@@ -67,7 +67,7 @@ The open-source, creator-credited prompt library, technical handbook, and instal
 ### Upstream API Token Rates (Verified `2026-12-09`, Paid Tier Only)
 - **Google Gemini API (Standard):** `$1.50/1M` input · `$7.50/1M` text/thinking out · `$30.00/1M` image out -> **`1K = $0.0336`** (`1,120` tok) · **`2K = $0.0504`** (`1,680` tok) · **`4K = $0.1134`** (`3,780` tok) · **`8K = $0.3402`** (`11,340` tok); Batch API = 50% off.
 - **`fal.ai` (`google/nano-banana-3*`):** `$1.764/1M` input · `$8.823/1M` text/thinking out · `$35.294/1M` image out (`1K = $0.03953` image floor + input & thinking tokens).
-- **Cost Rule:** Draft at `1K`, edit at `2K`, and call `upsample` (`4K`/`8K`) ONLY on approved masters. Plykit workspace credit prices will be published on `/nano-banana-3` once B-tier acceptance completes.
+- **Cost Rule:** Draft at `1K`, edit at `2K`, and call `upsample` (`4K`/`8K`) ONLY on approved masters. All 7 endpoints are live on [`plykit.ai/nano-banana-3`](https://plykit.ai/nano-banana-3) with upfront workspace credit quotes before every run (`120` free credits on email verification, never-expiring packs from `$4.90`, Starter from `$9.90/mo`).
 
 ---
 
