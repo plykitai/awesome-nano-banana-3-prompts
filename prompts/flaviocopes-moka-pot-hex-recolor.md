@@ -1,7 +1,7 @@
 # Multi-Turn Cobalt HEX (#0000EE) Moka Pot Repaint on Preserved RGBA
 > **保留透明 Alpha 通道的多轮钴蓝 HEX（#0000EE）摩卡壶改色实测**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_Nano_Banana_3-Plykit.ai-0EA5E9?style=for-the-badge)](https://plykit.ai/nano-banana-3?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts#flaviocopes-moka-pot-hex-recolor)
+[![Run on Plykit](https://img.shields.io/badge/Run_Nano_Banana_3-Plykit.ai-0EA5E9?style=for-the-badge)](https://plykit.ai/nano-banana-3/prompts?prompt=flaviocopes-moka-pot-hex-recolor&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts)
 
 | Field | Value |
 |---|---|
@@ -29,6 +29,6 @@ Repaint the metallic body of the moka pot in matte cobalt blue (#0000EE) with a 
 
 ---
 
-- **Run on Plykit (All 7 Endpoints Live):** [Open Nano Banana 3 Hub (edit) →](https://plykit.ai/nano-banana-3?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts#flaviocopes-moka-pot-hex-recolor)
+- **Run on Plykit (All 7 Endpoints Live):** [Open Nano Banana 3 Hub (edit) →](https://plykit.ai/nano-banana-3/prompts?prompt=flaviocopes-moka-pot-hex-recolor&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts)
 - **Original Source / Credit:** [@flaviocopes](https://flaviocopes.com/nano-banana-3/)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

@@ -1,7 +1,7 @@
 # Search-Grounded 5-Stage Chocolate Process Slide (Web Search On)
 > **联网检索驱动信息图：黑巧 Bean-to-Bar 五阶段温控流程页**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_Nano_Banana_3-Plykit.ai-0EA5E9?style=for-the-badge)](https://plykit.ai/nano-banana-3?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts#google-cloud-search-bean-to-bar)
+[![Run on Plykit](https://img.shields.io/badge/Run_Nano_Banana_3-Plykit.ai-0EA5E9?style=for-the-badge)](https://plykit.ai/nano-banana-3/prompts?prompt=google-cloud-search-bean-to-bar&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts)
 
 | Field | Value |
 |---|---|
@@ -29,6 +29,6 @@ Search for typical fermentation, roasting, conching, and tempering times and tem
 
 ---
 
-- **Run on Plykit (All 7 Endpoints Live):** [Open Nano Banana 3 Hub (text-to-image) →](https://plykit.ai/nano-banana-3?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts#google-cloud-search-bean-to-bar)
+- **Run on Plykit (All 7 Endpoints Live):** [Open Nano Banana 3 Hub (text-to-image) →](https://plykit.ai/nano-banana-3/prompts?prompt=google-cloud-search-bean-to-bar&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts)
 - **Original Source / Credit:** [@GoogleCloud](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

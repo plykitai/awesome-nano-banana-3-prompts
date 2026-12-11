@@ -1,7 +1,7 @@
 # 4-Layer Poster Decomposition with Restored Occluded Headline
 > **成品跑鞋海报 4 层自动拆解（智能补全被遮挡大字）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_Nano_Banana_3-Plykit.ai-0EA5E9?style=for-the-badge)](https://plykit.ai/nano-banana-3?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts#google-cloud-4layer-shoe-ad)
+[![Run on Plykit](https://img.shields.io/badge/Run_Nano_Banana_3-Plykit.ai-0EA5E9?style=for-the-badge)](https://plykit.ai/nano-banana-3/prompts?prompt=google-cloud-4layer-shoe-ad&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts)
 
 | Field | Value |
 |---|---|
@@ -29,6 +29,6 @@ Decompose this 16:9 poster into 4 aligned layers on the original canvas: Layer 1
 
 ---
 
-- **Run on Plykit (All 7 Endpoints Live):** [Open Nano Banana 3 Hub (layer-decomposition) →](https://plykit.ai/nano-banana-3?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts#google-cloud-4layer-shoe-ad)
+- **Run on Plykit (All 7 Endpoints Live):** [Open Nano Banana 3 Hub (layer-decomposition) →](https://plykit.ai/nano-banana-3/prompts?prompt=google-cloud-4layer-shoe-ad&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts)
 - **Original Source / Credit:** [@GoogleCloud](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

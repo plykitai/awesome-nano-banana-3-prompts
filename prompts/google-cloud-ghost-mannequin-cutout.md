@@ -1,7 +1,7 @@
 # Ghost-Mannequin Apparel Extraction onto True RGBA Transparency
 > **街拍服装隐形模特（Ghost-Mannequin）原生 RGBA 透明提取**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_Nano_Banana_3-Plykit.ai-0EA5E9?style=for-the-badge)](https://plykit.ai/nano-banana-3?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts#google-cloud-ghost-mannequin-cutout)
+[![Run on Plykit](https://img.shields.io/badge/Run_Nano_Banana_3-Plykit.ai-0EA5E9?style=for-the-badge)](https://plykit.ai/nano-banana-3/prompts?prompt=google-cloud-ghost-mannequin-cutout&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts)
 
 | Field | Value |
 |---|---|
@@ -29,6 +29,6 @@ Extract each apparel item from this candid street-style shot onto a transparent 
 
 ---
 
-- **Run on Plykit (All 7 Endpoints Live):** [Open Nano Banana 3 Hub (segment) →](https://plykit.ai/nano-banana-3?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts#google-cloud-ghost-mannequin-cutout)
+- **Run on Plykit (All 7 Endpoints Live):** [Open Nano Banana 3 Hub (segment) →](https://plykit.ai/nano-banana-3/prompts?prompt=google-cloud-ghost-mannequin-cutout&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts)
 - **Original Source / Credit:** [@GoogleCloud](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

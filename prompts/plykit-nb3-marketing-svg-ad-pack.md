@@ -1,12 +1,12 @@
 # Marketing Studio 4:5 Hybrid Layered SVG Ad (Live Headline, Price & CTA)
 > **营销工坊 4:5 活字分层 SVG 广告图（标题、价格角标与按钮均可零积分再编辑）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_Nano_Banana_3-Plykit.ai-0EA5E9?style=for-the-badge)](https://plykit.ai/nano-banana-3?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-marketing-svg-ad-pack)
+[![Run on Plykit](https://img.shields.io/badge/Run_Nano_Banana_3-Plykit.ai-0EA5E9?style=for-the-badge)](https://plykit.ai/nano-banana-3/prompts?prompt=plykit-nb3-marketing-svg-ad-pack&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `plykit-nb3-marketing-svg-ad-pack` |
-| **Origin & Verification** | Plykit Lab (Plykit Blueprint (Pending Live Render)) / Plykit 原创蓝图（待接入后实测出图） |
+| **Origin & Verification** | Plykit Lab (Plykit Lab Live Render) / Plykit Lab 实拍已渲染 |
 | **Author / Credit** | [@plykitai](https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-marketing-svg-ad-pack) |
 | **Mode** | `svg-layering` |
 | **Official Endpoint** | `google/nano-banana-3/svg-layering` |
@@ -15,6 +15,10 @@
 | **Language** | `en` |
 | **Published** | `2026-12-09` |
 | **Tags** | `plykit-blueprint`, `marketing-studio`, `svg-layering`, `live-text` |
+
+## Plykit Lab Live Render Preview
+
+[![Marketing Studio 4:5 Hybrid Layered SVG Ad (Live Headline, Price & CTA)](../assets/renders/nb3-svg-ad-4x5.webp)](https://plykit.ai/nano-banana-3/prompts?prompt=plykit-nb3-marketing-svg-ad-pack&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts)
 
 ## Production Notes / 实战要点
 
@@ -29,6 +33,6 @@ Generate a 4:5 social performance ad as a self-contained layered SVG with live e
 
 ---
 
-- **Run on Plykit (All 7 Endpoints Live):** [Open Nano Banana 3 Hub (svg-layering) →](https://plykit.ai/nano-banana-3?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-marketing-svg-ad-pack)
+- **Run on Plykit (All 7 Endpoints Live):** [Open Nano Banana 3 Hub (svg-layering) →](https://plykit.ai/nano-banana-3/prompts?prompt=plykit-nb3-marketing-svg-ad-pack&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts)
 - **Original Source / Credit:** [@plykitai](https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-marketing-svg-ad-pack)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

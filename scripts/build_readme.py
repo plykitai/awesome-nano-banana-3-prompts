@@ -33,7 +33,8 @@ CATEGORY_META = [
 VERIFICATION_LABELS = {
     "official_example": ("Official Google Docs Example", "Google 官方文档样例"),
     "community_tested": ("Community Tested Example", "社区实测样例"),
-    "authored_blueprint_pending_render": ("Plykit Blueprint (Pending Live Render)", "Plykit 原创蓝图（待接入后实测出图）"),
+    "plykit_live_rendered": ("Plykit Lab Live Render", "Plykit Lab 实拍已渲染"),
+    "authored_blueprint_pending_render": ("Plykit Blueprint (Pending Live Render)", "Plykit 原创蓝图（待实测出图）"),
 }
 
 
@@ -43,7 +44,7 @@ def truncate_oneline(text: str, limit: int = 105) -> str:
 
 
 def render_prompt_file(entry: dict) -> str:
-    run_url = f"https://plykit.ai/nano-banana-3?{UTM_PROMPT}#{entry['id']}"
+    run_url = f"https://plykit.ai/nano-banana-3/prompts?prompt={entry['id']}&{UTM_PROMPT}"
     ver_en, ver_zh = VERIFICATION_LABELS.get(entry.get("verification_status", ""), ("Verified Entry", "已核验条目"))
     origin_badge = (
         f"Plykit Lab ({ver_en})"
@@ -70,6 +71,14 @@ def render_prompt_file(entry: dict) -> str:
         f"| **Tags** | {', '.join(f'`{t}`' for t in entry.get('tags', []))} |",
         "",
     ]
+
+    if entry.get("preview_asset"):
+        lines.extend([
+            "## Plykit Lab Live Render Preview",
+            "",
+            f"[![{entry['title_en']}](../{entry['preview_asset']})]({run_url})",
+            "",
+        ])
 
     if entry.get("notes_en") or entry.get("notes_zh"):
         lines.extend([
@@ -103,6 +112,9 @@ def render_readme_en(data: dict) -> str:
     entries = data["entries"]
     total = len(entries)
     lab_count = sum(1 for e in entries if e["origin"] == "plykit-lab")
+    rendered_entries = [e for e in entries if e.get("preview_asset")]
+    rendered_count = len(rendered_entries)
+    pending_count = sum(1 for e in entries if e.get("verification_status") == "authored_blueprint_pending_render")
     comm_count = total - lab_count
     updated = data["updated_at"]
 
@@ -136,9 +148,9 @@ def render_readme_en(data: dict) -> str:
         "",
         f"**[▶ Run All 7 Endpoints Live on Plykit](https://plykit.ai/nano-banana-3?{UTM_README})** · **[🧩 Browse Prompt Library](https://plykit.ai/nano-banana-3/prompts?{UTM_README})** · **[📖 Read the 2026 NB3 Guide](https://plykit.ai/posts/nano-banana-3-prompt-guide-2026?{UTM_README})** · **[🤖 Install Agent Skill](#installable-ai-agent-skill)**",
         "",
-        f"> **Live Release Status (`2026-12-09`):** Google launched Nano Banana 3 on Dec 8, 2026 and all 7 `fal.ai` endpoints went live on Dec 9, 2026. **All 7 official Nano Banana 3 endpoints are now LIVE & ACTIVE on Plykit ([`/nano-banana-3`](https://plykit.ai/nano-banana-3?{UTM_README}), verified 2026-12-09)** with transparent live workspace credit quotes. All {comm_count} external prompts link directly to verified Google/community sources (`2026-12-09`), and all {lab_count} Plykit commercial/KDP prompts are clearly labeled as authored workflow templates pending live gallery renders.",
+        f"> **Live Release Status (`{updated}`):** Google launched Nano Banana 3 on Dec 8, 2026 and all 7 `fal.ai` endpoints went live on Dec 9, 2026. **All 7 official Nano Banana 3 endpoints are LIVE & ACTIVE on Plykit ([`/nano-banana-3`](https://plykit.ai/nano-banana-3?{UTM_README}))** with transparent workspace credit quotes. This repository includes **{rendered_count} live-rendered Plykit Lab visual samples** (`assets/renders/`), **{pending_count} authored workflow blueprints pending gallery render**, and **{comm_count} creator-credited external/official prompts**.",
         "",
-        f"- **{total} curated full prompts** in [`prompts/`](prompts/) and machine-readable [`data/prompts.json`](data/prompts.json) (**{comm_count} verified external/official prompts** + **{lab_count} Plykit commercial & KDP blueprints**)",
+        f"- **{total} curated full prompts** in [`prompts/`](prompts/) and machine-readable [`data/prompts.json`](data/prompts.json) (**{rendered_count} live-rendered Plykit Lab samples** + **{pending_count} Plykit blueprints** + **{comm_count} verified external/official prompts**)",
         "- **100% creator-credited**: every external prompt links directly to its original public post or Google documentation with a 24h takedown SLA",
         "- **Truth-synced parameters**: every endpoint ID, enum, default, resolution token cost, and limitation verified against live `fal.ai` OpenAPI schemas (`2026-12-09`)",
         "- **Plykit Open Ecosystem**: companion to [`plykitai/awesome-happywan-prompts`](https://github.com/plykitai/awesome-happywan-prompts)",
@@ -178,7 +190,7 @@ def render_readme_en(data: dict) -> str:
         "### Upstream API Token Rates (Verified `2026-12-09`, Paid Tier Only)",
         "- **Google Gemini API (Standard):** `$1.50/1M` input · `$7.50/1M` text/thinking out · `$30.00/1M` image out -> **`1K = $0.0336`** (`1,120` tok) · **`2K = $0.0504`** (`1,680` tok) · **`4K = $0.1134`** (`3,780` tok) · **`8K = $0.3402`** (`11,340` tok); Batch API = 50% off.",
         "- **`fal.ai` (`google/nano-banana-3*`):** `$1.764/1M` input · `$8.823/1M` text/thinking out · `$35.294/1M` image out (`1K = $0.03953` image floor + input & thinking tokens).",
-        "- **Cost Rule:** Draft at `1K`, edit at `2K`, and call `upsample` (`4K`/`8K`) ONLY on approved masters. Plykit workspace credit prices will be published on `/nano-banana-3` once B-tier acceptance completes.",
+        f"- **Cost Rule:** Draft at `1K`, edit at `2K`, and call `upsample` (`4K`/`8K`) ONLY on approved masters. All 7 endpoints are live on [`plykit.ai/nano-banana-3`](https://plykit.ai/nano-banana-3?{UTM_README}) with upfront workspace credit quotes before every run (`120` free credits on email verification, never-expiring packs from `$4.90`, Starter from `$9.90/mo`).",
         "",
         "---",
         "",
@@ -193,12 +205,28 @@ def render_readme_en(data: dict) -> str:
         "",
         "## Installable AI Agent Skill",
         "",
-        "Equip Claude Code, Codex, Cursor, or OpenClaw with our **Nano Banana 3 Prompt Director** (`skill/SKILL.md`) to enforce all 7 endpoint constraints, Keep Clauses, HEX locks, and 1K->2K->8K cost rules:",
+        "Equip Claude Code, Codex, Cursor, or OpenClaw with our **Nano Banana 3 Prompt Director** ([`skills/nano-banana-3-prompts/SKILL.md`](skills/nano-banana-3-prompts/SKILL.md), legacy alias [`skill/SKILL.md`](skill/SKILL.md)) to enforce all 7 endpoint constraints, Keep Clauses, HEX locks, and 1K->2K->8K cost rules:",
         "",
         "```bash",
         "# Install directly via skills CLI (Claude Code / Codex / Cursor / OpenClaw)",
         "npx skills add plykitai/awesome-nano-banana-3-prompts",
         "```",
+        "",
+        "---",
+        "",
+        f"## Plykit Lab Live Renders Showcase ({rendered_count} Verified Outputs)",
+        "",
+        "Every preview below is a live Nano Banana 3 output hosted on Plykit. Click any render to open its prompt card directly in the interactive gallery:",
+        "",
+        "| Preview | Prompt & Specs | Actions |",
+        "|---|---|---|",
+    ])
+    for e in rendered_entries:
+        run_url = f"https://plykit.ai/nano-banana-3/prompts?prompt={e['id']}&{UTM_README}"
+        parts.append(
+            f"| <a href=\"{run_url}\"><img src=\"{e['preview_asset']}\" alt=\"{e['title_en']}\" width=\"220\" /></a> | **[{e['title_en']}](prompts/{e['id']}.md)**<br>`{e['mode']}` · `{e['resolution']}` · `{e['aspect']}` | [View Prompt](prompts/{e['id']}.md)<br>[▶ Run on Plykit]({run_url}) |"
+        )
+    parts.extend([
         "",
         "---",
         "",
@@ -210,12 +238,19 @@ def render_readme_en(data: dict) -> str:
         items = by_cat.get(slug, [])
         parts.append(f"### {en_name}")
         parts.append("")
-        parts.append("| Title | Mode | Res / Think | Origin & Credit | Prompt File |")
+        parts.append("| Title & Preview | Mode | Res / Think | Origin & Credit | Actions |")
         parts.append("|---|---|---|---|---|")
         for e in items:
-            origin_tag = "Plykit Blueprint" if e["origin"] == "plykit-lab" else f"[{e['author']}]({e['source_url']})"
+            if e.get("verification_status") == "plykit_live_rendered":
+                origin_tag = "🧪 Plykit Lab (Live Render)"
+            elif e["origin"] == "plykit-lab":
+                origin_tag = "Plykit Blueprint (Pending Render)"
+            else:
+                origin_tag = f"[{e['author']}]({e['source_url']})"
+            run_url = f"https://plykit.ai/nano-banana-3/prompts?prompt={e['id']}&{UTM_README}"
+            thumb = f"<br><img src=\"{e['preview_asset']}\" width=\"140\" alt=\"{e['title_en']}\" />" if e.get("preview_asset") else ""
             parts.append(
-                f"| **{e['title_en']}** | `{e['mode']}` | `{e['resolution']}` / `{e['thinking_level']}` | {origin_tag} | [View Prompt](prompts/{e['id']}.md) |"
+                f"| **[{e['title_en']}](prompts/{e['id']}.md)**{thumb} | `{e['mode']}` | `{e['resolution']}` / `{e['thinking_level']}` | {origin_tag} | [Prompt](prompts/{e['id']}.md) · [▶ Run]({run_url}) |"
             )
         parts.append("")
 
@@ -237,6 +272,9 @@ def render_readme_zh(data: dict) -> str:
     entries = data["entries"]
     total = len(entries)
     lab_count = sum(1 for e in entries if e["origin"] == "plykit-lab")
+    rendered_entries = [e for e in entries if e.get("preview_asset")]
+    rendered_count = len(rendered_entries)
+    pending_count = sum(1 for e in entries if e.get("verification_status") == "authored_blueprint_pending_render")
     comm_count = total - lab_count
     updated = data["updated_at"]
 
@@ -263,7 +301,7 @@ def render_readme_zh(data: dict) -> str:
         "",
         f"**[▶ 立即在 Plykit 实跑全部 7 大端点](https://plykit.ai/zh/nano-banana-3?{UTM_README})** · **[🧩 浏览提示词库](https://plykit.ai/zh/nano-banana-3/prompts?{UTM_README})** · **[📖 阅读 2026 NB3 终极攻略](https://plykit.ai/zh/posts/nano-banana-3-prompt-guide-2026?{UTM_README})**",
         "",
-        f"> **实时上线状态（2026-12-09）：** Google 于 12 月 8 日正式发布 Nano Banana 3，全量 7 个 `fal.ai` 端点已于 12 月 9 日上线。**All 7 official Nano Banana 3 endpoints are now LIVE & ACTIVE on Plykit（[立即体验 `/nano-banana-3`](https://plykit.ai/zh/nano-banana-3?{UTM_README})，2026-12-09 核验）**，工作台内提交前明码显示实时积分报价。本仓 {comm_count} 条外部提示词均直接署名并附真实一手链接，{lab_count} 条 Plykit 商用/KDP 模板明确标注为待实测画廊样片的工作流蓝图。",
+        f"> **实时上线状态（{updated}）：** Google 于 12 月 8 日正式发布 Nano Banana 3，全量 7 个 `fal.ai` 端点已上线。**全部 7 大官方端点已在 Plykit 正式可用（[立即体验 `/nano-banana-3`](https://plykit.ai/zh/nano-banana-3?{UTM_README})）**，工作台提交前明码显示实时积分报价。本仓已回流 **{rendered_count} 张 Plykit Lab 实拍渲染图**（`assets/renders/`），另含 **{pending_count} 条待实测出图的商用蓝图** 与 **{comm_count} 条带原帖署名的外部核验提示词**。",
         "",
         "## 7 大官方端点与上游定价速查（2026-12-09 核验）",
         "",
@@ -280,20 +318,39 @@ def render_readme_zh(data: dict) -> str:
         "3. [03 · 自动图层拆解、原生 RGBA 抠图与混合分层 SVG 真相](guides/03-layers-rgba-and-editable-svg.md)",
         "4. [04 · 电商 HEX 锁色、Amazon KDP 出版与 4K/8K 放大工作流](guides/04-ecommerce-hex-kdp-and-8k-upsample.md)",
         "",
-        f"## 精选提示词库（共 {total} 条：{comm_count} 外部核验 + {lab_count} Plykit 商用蓝图）",
+        f"## Plykit Lab 实拍渲染预览（{rendered_count} 张现网实拍）",
         "",
+        "| 实拍预览 | 标题与参数 | 操作 |",
+        "|---|---|---|",
     ]
+    for e in rendered_entries:
+        run_url = f"https://plykit.ai/zh/nano-banana-3/prompts?prompt={e['id']}&{UTM_README}"
+        parts.append(
+            f"| <a href=\"{run_url}\"><img src=\"{e['preview_asset']}\" alt=\"{e['title_zh']}\" width=\"220\" /></a> | **[{e['title_zh']}](prompts/{e['id']}.md)**<br>`{e['mode']}` · `{e['resolution']}` · `{e['aspect']}` | [查看提示词](prompts/{e['id']}.md)<br>[▶ 在 Plykit 运行]({run_url}) |"
+        )
+    parts.extend([
+        "",
+        f"## 精选提示词库（共 {total} 条：{rendered_count} 实拍 + {pending_count} 蓝图 + {comm_count} 外部核验）",
+        "",
+    ])
 
     for slug, _, zh_name in CATEGORY_META:
         items = by_cat.get(slug, [])
         parts.append(f"### {zh_name}（{len(items)}）")
         parts.append("")
-        parts.append("| 标题 | 端点模式 | 分辨率 / 思考 | 来源与署名 | 详情文件 |")
+        parts.append("| 标题与预览 | 端点模式 | 分辨率 / 思考 | 来源与署名 | 操作 |")
         parts.append("|---|---|---|---|---|")
         for e in items:
-            origin_tag = "Plykit 商用蓝图" if e["origin"] == "plykit-lab" else f"[{e['author']}]({e['source_url']})"
+            if e.get("verification_status") == "plykit_live_rendered":
+                origin_tag = "🧪 Plykit Lab 实拍"
+            elif e["origin"] == "plykit-lab":
+                origin_tag = "Plykit 商用蓝图（待渲染）"
+            else:
+                origin_tag = f"[{e['author']}]({e['source_url']})"
+            run_url = f"https://plykit.ai/zh/nano-banana-3/prompts?prompt={e['id']}&{UTM_README}"
+            thumb = f"<br><img src=\"{e['preview_asset']}\" width=\"140\" alt=\"{e['title_zh']}\" />" if e.get("preview_asset") else ""
             parts.append(
-                f"| **{e['title_zh']}** | `{e['mode']}` | `{e['resolution']}` / `{e['thinking_level']}` | {origin_tag} | [查看提示词](prompts/{e['id']}.md) |"
+                f"| **[{e['title_zh']}](prompts/{e['id']}.md)**{thumb} | `{e['mode']}` | `{e['resolution']}` / `{e['thinking_level']}` | {origin_tag} | [提示词](prompts/{e['id']}.md) · [▶ 运行]({run_url}) |"
             )
         parts.append("")
 

@@ -1,12 +1,12 @@
 # Amazon KDP Full-Wrap Cover (Front + Spine + Back Barcode Box) Layered SVG
 > **Amazon KDP 全包裹封面分层 SVG（含正面主标题、书脊字与背面白底条码框）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_Nano_Banana_3-Plykit.ai-0EA5E9?style=for-the-badge)](https://plykit.ai/nano-banana-3?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-kdp-wrap-cover-svg)
+[![Run on Plykit](https://img.shields.io/badge/Run_Nano_Banana_3-Plykit.ai-0EA5E9?style=for-the-badge)](https://plykit.ai/nano-banana-3/prompts?prompt=plykit-nb3-kdp-wrap-cover-svg&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `plykit-nb3-kdp-wrap-cover-svg` |
-| **Origin & Verification** | Plykit Lab (Plykit Blueprint (Pending Live Render)) / Plykit 原创蓝图（待接入后实测出图） |
+| **Origin & Verification** | Plykit Lab (Plykit Blueprint (Pending Live Render)) / Plykit 原创蓝图（待实测出图） |
 | **Author / Credit** | [@plykitai](https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-kdp-wrap-cover-svg) |
 | **Mode** | `svg-layering` |
 | **Official Endpoint** | `google/nano-banana-3/svg-layering` |
@@ -29,6 +29,6 @@ Create a full-wrap paperback book cover layout as a layered SVG with live editab
 
 ---
 
-- **Run on Plykit (All 7 Endpoints Live):** [Open Nano Banana 3 Hub (svg-layering) →](https://plykit.ai/nano-banana-3?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-kdp-wrap-cover-svg)
+- **Run on Plykit (All 7 Endpoints Live):** [Open Nano Banana 3 Hub (svg-layering) →](https://plykit.ai/nano-banana-3/prompts?prompt=plykit-nb3-kdp-wrap-cover-svg&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts)
 - **Original Source / Credit:** [@plykitai](https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-kdp-wrap-cover-svg)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

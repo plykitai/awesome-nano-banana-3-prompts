@@ -1,12 +1,12 @@
 # Hard-Mask Background Restage (100% Pixel-Locked Product Label)
 > **二值硬遮罩商拍换景（100% 锁定商品原像素与微距小字不重绘）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_Nano_Banana_3-Plykit.ai-0EA5E9?style=for-the-badge)](https://plykit.ai/nano-banana-3?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-mask-packaging-proof)
+[![Run on Plykit](https://img.shields.io/badge/Run_Nano_Banana_3-Plykit.ai-0EA5E9?style=for-the-badge)](https://plykit.ai/nano-banana-3/prompts?prompt=plykit-nb3-mask-packaging-proof&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `plykit-nb3-mask-packaging-proof` |
-| **Origin & Verification** | Plykit Lab (Plykit Blueprint (Pending Live Render)) / Plykit 原创蓝图（待接入后实测出图） |
+| **Origin & Verification** | Plykit Lab (Plykit Blueprint (Pending Live Render)) / Plykit 原创蓝图（待实测出图） |
 | **Author / Credit** | [@plykitai](https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-mask-packaging-proof) |
 | **Mode** | `edit` |
 | **Official Endpoint** | `google/nano-banana-3/edit` |
@@ -29,6 +29,6 @@ Replace ONLY the white-masked background area around the skincare serum bottle w
 
 ---
 
-- **Run on Plykit (All 7 Endpoints Live):** [Open Nano Banana 3 Hub (edit) →](https://plykit.ai/nano-banana-3?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-mask-packaging-proof)
+- **Run on Plykit (All 7 Endpoints Live):** [Open Nano Banana 3 Hub (edit) →](https://plykit.ai/nano-banana-3/prompts?prompt=plykit-nb3-mask-packaging-proof&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts)
 - **Original Source / Credit:** [@plykitai](https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-mask-packaging-proof)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

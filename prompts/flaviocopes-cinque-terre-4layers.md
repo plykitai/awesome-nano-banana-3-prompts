@@ -1,7 +1,7 @@
 # Cinque Terre Poster 4-Layer Registered PNG Decomposition
 > **五渔村海报 4 层全画幅对齐拆解（实测约 50s · 4,480 图像 Token）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_Nano_Banana_3-Plykit.ai-0EA5E9?style=for-the-badge)](https://plykit.ai/nano-banana-3?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts#flaviocopes-cinque-terre-4layers)
+[![Run on Plykit](https://img.shields.io/badge/Run_Nano_Banana_3-Plykit.ai-0EA5E9?style=for-the-badge)](https://plykit.ai/nano-banana-3/prompts?prompt=flaviocopes-cinque-terre-4layers&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts)
 
 | Field | Value |
 |---|---|
@@ -29,6 +29,6 @@ Decompose this image into 4 separate full-canvas registered layers (do not re-ce
 
 ---
 
-- **Run on Plykit (All 7 Endpoints Live):** [Open Nano Banana 3 Hub (layer-decomposition) →](https://plykit.ai/nano-banana-3?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts#flaviocopes-cinque-terre-4layers)
+- **Run on Plykit (All 7 Endpoints Live):** [Open Nano Banana 3 Hub (layer-decomposition) →](https://plykit.ai/nano-banana-3/prompts?prompt=flaviocopes-cinque-terre-4layers&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-nano-banana-3-prompts)
 - **Original Source / Credit:** [@flaviocopes](https://flaviocopes.com/nano-banana-3/)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

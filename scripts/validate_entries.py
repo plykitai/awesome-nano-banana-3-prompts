@@ -14,6 +14,7 @@ VALID_ORIGINS = {"plykit-lab", "community"}
 VALID_VERIFICATION = {
     "official_example",
     "community_tested",
+    "plykit_live_rendered",
     "authored_blueprint_pending_render",
 }
 VALID_CATEGORIES = {
@@ -101,8 +102,12 @@ def main() -> int:
             lab_count += 1
             if e.get("author") != "@plykitai":
                 errors.append(f"{eid}: plykit-lab entry must credit @plykitai")
-            if ver != "authored_blueprint_pending_render":
-                errors.append(f"{eid}: unrendered plykit-lab entry must have verification_status='authored_blueprint_pending_render'")
+            if ver not in {"plykit_live_rendered", "authored_blueprint_pending_render"}:
+                errors.append(f"{eid}: plykit-lab entry invalid verification_status '{ver}'")
+            if ver == "plykit_live_rendered":
+                pa = e.get("preview_asset")
+                if not pa or not (ROOT / pa).exists():
+                    errors.append(f"{eid}: plykit_live_rendered requires existing preview_asset, got {pa!r}")
         else:
             comm_count += 1
             if ver not in {"official_example", "community_tested"}:
@@ -157,9 +162,9 @@ def main() -> int:
     if not assets_dir.exists():
         errors.append("Missing assets/ directory")
     else:
-        for asset in assets_dir.glob("*"):
+        for asset in assets_dir.rglob("*"):
             if asset.is_file() and asset.stat().st_size > MAX_ASSET_BYTES:
-                errors.append(f"Asset too large (>300KB): {asset.name} ({asset.stat().st_size} bytes)")
+                errors.append(f"Asset too large (>300KB): {asset.relative_to(ROOT)} ({asset.stat().st_size} bytes)")
 
     # Scan text files for forbidden domains, leaked internal paths, or untagged plykit links
     text_exts = {".md", ".json", ".yml", ".yaml", ".py"}
@@ -190,6 +195,7 @@ def main() -> int:
         "LICENSE",
         "CONTRIBUTING.md",
         "skill/SKILL.md",
+        "skills/nano-banana-3-prompts/SKILL.md",
         "guides/01-seven-endpoints-and-specs.md",
         "guides/02-editability-keep-clauses-and-masks.md",
         "guides/03-layers-rgba-and-editable-svg.md",
