@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.0.0",
-  "updated_at": "2026-12-11",
+  "schema_version": "2.0.0-distribution",
+  "updated_at": "2026-12-12",
   "model": "Google Nano Banana 3 (gemini-nano-banana-3)",
   "repository": "https://github.com/plykitai/awesome-nano-banana-3-prompts",
   "publish_status": "public_live_v1",
@@ -14,9 +14,7 @@
       "verification_status": "official_example",
       "title_en": "Milanese Gallery Sofa HEX Recolor (#C86D49) & Marble Swap",
       "title_zh": "米兰画廊沙发精准 HEX 换色（#C86D49）与大理石底座替换",
-      "category": "object-isolation-edit",
       "mode": "edit",
-      "endpoint_id": "google/nano-banana-3/edit",
       "author": "@GoogleCloud",
       "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
       "published_at": "2026-12-08",
@@ -33,7 +31,40 @@
       ],
       "notes_en": "Official Google Cloud prompt guide formula: [Change] + [Target] + [Material/HEX] + [Keep Clause]. Keeps the Murano lamp, terrazzo floor, daylight, and camera angle locked.",
       "notes_zh": "Google Cloud 官方提示词范式：[改动]+[目标]+[材质与 HEX 色值]+[Keep Clause 锁定条款]，确保玻璃台灯、水磨石地面与光影机位完全不变。",
-      "prompt": "Reupholster the cobalt sofa in this Milanese design gallery in warm terracotta bouclé (#C86D49) and swap the green marble plinth for honed travertine. Keep the amber Murano glass lamp, glass vessels, terrazzo floor, daylight, and camera angle identical."
+      "prompt": "Reupholster the cobalt sofa in this Milanese design gallery in warm terracotta bouclé (#C86D49) and swap the green marble plinth for honed travertine. Keep the amber Murano glass lamp, glass vessels, terrazzo floor, daylight, and camera angle identical.",
+      "tags_l3": [
+        "object-isolation-edit",
+        "hex-color",
+        "keep-clause",
+        "interior-edit",
+        "official-guide"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "image_editing_restoration_localization"
+      ],
+      "output_type": "before_after_edit_tool",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "community",
+        "creator_handle": "@GoogleCloud",
+        "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+        "via_collection": null,
+        "license_spdx": "NOASSERTION",
+        "sample_origin": "creator_source",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "google-cloud-sketch-annotation-move",
@@ -41,9 +72,7 @@
       "verification_status": "official_example",
       "title_en": "Visual Sketch Annotation: Move Chair & Replace Cube with Lamp",
       "title_zh": "手绘圈选与箭头批注：移动单椅并替换为落地灯",
-      "category": "object-isolation-edit",
       "mode": "edit",
-      "endpoint_id": "google/nano-banana-3/edit",
       "author": "@GoogleCloud",
       "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
       "published_at": "2026-12-08",
@@ -60,7 +89,40 @@
       ],
       "notes_en": "Uses soft-mask sketch annotations (dashed blue circle, blue arrow, red circle) and explicitly instructs removing all drawn markup while matching ambient room shadows.",
       "notes_zh": "通过虚线蓝圈、蓝色箭头与红圈完成软遮罩空间调度，同时强制指令抹除所有手绘标记并重新匹配室内日光投影。",
-      "prompt": "Move the cognac leather tubular-chrome lounge chair inside the dashed blue circle across to the sunlit window where the blue arrow points, angled inward toward the coffee table. Replace the wooden cube circled in red with an arched brushed-chrome floor lamp. Remove all drawn marks and match the room's daylight and shadows."
+      "prompt": "Move the cognac leather tubular-chrome lounge chair inside the dashed blue circle across to the sunlit window where the blue arrow points, angled inward toward the coffee table. Replace the wooden cube circled in red with an arched brushed-chrome floor lamp. Remove all drawn marks and match the room's daylight and shadows.",
+      "tags_l3": [
+        "object-isolation-edit",
+        "soft-mask",
+        "sketch-annotation",
+        "relight",
+        "official-guide"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "image_editing_restoration_localization"
+      ],
+      "output_type": "before_after_edit_tool",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "community",
+        "creator_handle": "@GoogleCloud",
+        "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+        "via_collection": null,
+        "license_spdx": "NOASSERTION",
+        "sample_origin": "creator_source",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "google-cloud-binary-mask-apparel",
@@ -68,9 +130,7 @@
       "verification_status": "official_example",
       "title_en": "Hard Binary Mask Apparel Swap (Keep Trench Coat & Pose)",
       "title_zh": "二值硬遮罩服装替换（严格锁死风衣、站姿与石阶）",
-      "category": "object-isolation-edit",
       "mode": "edit",
-      "endpoint_id": "google/nano-banana-3/edit",
       "author": "@GoogleCloud",
       "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
       "published_at": "2026-12-08",
@@ -87,7 +147,40 @@
       ],
       "notes_en": "Pairs an opaque base image (<=2K recommended) with a pixel-aligned lossless binary PNG mask_url plus image 2 garment reference so unmasked pixels remain locked.",
       "notes_zh": "搭配不透明底图（建议 <=2K）、像素对齐的无损二值 PNG mask_url 与参考服饰图 2，保证遮罩外像素零漂移。",
-      "prompt": "Replace only the masked jeans with the pleated black wool midi skirt from image 2. Keep the leather trench coat, pose, and concrete steps locked."
+      "prompt": "Replace only the masked jeans with the pleated black wool midi skirt from image 2. Keep the leather trench coat, pose, and concrete steps locked.",
+      "tags_l3": [
+        "object-isolation-edit",
+        "binary-mask",
+        "fashion",
+        "multi-ref",
+        "official-guide"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "image_editing_restoration_localization"
+      ],
+      "output_type": "before_after_edit_tool",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "community",
+        "creator_handle": "@GoogleCloud",
+        "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+        "via_collection": null,
+        "license_spdx": "NOASSERTION",
+        "sample_origin": "creator_source",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "google-cloud-ghost-mannequin-cutout",
@@ -95,9 +188,7 @@
       "verification_status": "official_example",
       "title_en": "Ghost-Mannequin Apparel Extraction onto True RGBA Transparency",
       "title_zh": "街拍服装隐形模特（Ghost-Mannequin）原生 RGBA 透明提取",
-      "category": "rgba-cutouts",
       "mode": "segment",
-      "endpoint_id": "google/nano-banana-3/segment",
       "author": "@GoogleCloud",
       "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
       "published_at": "2026-12-08",
@@ -114,7 +205,40 @@
       ],
       "notes_en": "Extracts individual worn garments from lifestyle street photos while reconstructing occluded collar/back regions ghost-mannequin style with no cast shadow.",
       "notes_zh": "直接从街拍真人图中分离各件单品到原生 RGBA 透明底，自动脑补被遮挡的领口与内里结构，且不带杂乱投影。",
-      "prompt": "Extract each apparel item from this candid street-style shot onto a transparent background, reconstructing hidden sections ghost-mannequin style with crisp edges and no cast shadow."
+      "prompt": "Extract each apparel item from this candid street-style shot onto a transparent background, reconstructing hidden sections ghost-mannequin style with crisp edges and no cast shadow.",
+      "tags_l3": [
+        "rgba-cutouts",
+        "rgba",
+        "segment",
+        "ghost-mannequin",
+        "ecommerce"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "brand_ui_game_interactive_assets"
+      ],
+      "output_type": "transparent_layered_svg_perception",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "community",
+        "creator_handle": "@GoogleCloud",
+        "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+        "via_collection": null,
+        "license_spdx": "NOASSERTION",
+        "sample_origin": "creator_source",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "google-cloud-die-cut-vinyl-sticker",
@@ -122,9 +246,7 @@
       "verification_status": "official_example",
       "title_en": "Die-Cut Matte Vinyl Cloud Sticker (#1626C7 / #FF4D00 · RGBA)",
       "title_zh": "模切哑光贴纸生成（钴蓝 #1626C7 + 朱红 #FF4D00 · 原生透明底）",
-      "category": "rgba-cutouts",
       "mode": "text-to-image",
-      "endpoint_id": "google/nano-banana-3",
       "author": "@GoogleCloud",
       "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
       "published_at": "2026-12-08",
@@ -141,7 +263,40 @@
       ],
       "notes_en": "Always pair background='transparent' with output_format='png'. Specifying 'thick even white die-cut contour' and 'generous margin' prevents clipped edges.",
       "notes_zh": "务必开启 background='transparent' 与 output_format='png'；显式写出白色模切外边与四周留白可避免贴纸边缘裁切。",
-      "prompt": "Die-cut matte vinyl sticker for a cloud platform: circular Swiss-grid badge in electric cobalt (#1626C7) and white with a vermilion (#FF4D00) dot, reading \"99.99% UPTIME\" and \"GLOBAL CLOUD\", surrounded by a thick even white die-cut contour. Crisp edges, generous margin on all sides, isolated on a transparent background. No cast shadow."
+      "prompt": "Die-cut matte vinyl sticker for a cloud platform: circular Swiss-grid badge in electric cobalt (#1626C7) and white with a vermilion (#FF4D00) dot, reading \"99.99% UPTIME\" and \"GLOBAL CLOUD\", surrounded by a thick even white die-cut contour. Crisp edges, generous margin on all sides, isolated on a transparent background. No cast shadow.",
+      "tags_l3": [
+        "rgba-cutouts",
+        "rgba",
+        "sticker",
+        "hex-color",
+        "typography"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "brand_ui_game_interactive_assets"
+      ],
+      "output_type": "single_image",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "community",
+        "creator_handle": "@GoogleCloud",
+        "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+        "via_collection": null,
+        "license_spdx": "NOASSERTION",
+        "sample_origin": "creator_source",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "google-cloud-4layer-shoe-ad",
@@ -149,9 +304,7 @@
       "verification_status": "official_example",
       "title_en": "4-Layer Poster Decomposition with Restored Occluded Headline",
       "title_zh": "成品跑鞋海报 4 层自动拆解（智能补全被遮挡大字）",
-      "category": "layer-decomposition",
       "mode": "layer-decomposition",
-      "endpoint_id": "google/nano-banana-3/layer-decomposition",
       "author": "@GoogleCloud",
       "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
       "published_at": "2026-12-08",
@@ -168,7 +321,39 @@
       ],
       "notes_en": "Explicitly names all 4 layers and commands restoration of the hidden 'O', 'T', 'I' letters behind the shoe. Use thinking_level='high' so coordinates do not drift.",
       "notes_zh": "显式命名全部 4 个图层并指定补全被鞋身挡住的 O/T/I 字母；必须配合 thinking_level='high' 防止图层错位偏移。",
-      "prompt": "Decompose this 16:9 poster into 4 aligned layers on the original canvas: Layer 1 clean inpainted warm plaster wall with the diagonal window shadow; Layer 2 transparent PNG of ONLY the giant bold \"MOTION\" headline with the hidden middle letters \"O\", \"T\", and \"I\" fully restored behind the shoe; Layer 3 transparent PNG of ONLY the floating sculptural running shoe; Layer 4 transparent PNG of the corner metadata text. Keep every layer at its exact original position and size."
+      "prompt": "Decompose this 16:9 poster into 4 aligned layers on the original canvas: Layer 1 clean inpainted warm plaster wall with the diagonal window shadow; Layer 2 transparent PNG of ONLY the giant bold \"MOTION\" headline with the hidden middle letters \"O\", \"T\", and \"I\" fully restored behind the shoe; Layer 3 transparent PNG of ONLY the floating sculptural running shoe; Layer 4 transparent PNG of the corner metadata text. Keep every layer at its exact original position and size.",
+      "tags_l3": [
+        "layer-decomposition",
+        "inpainting",
+        "motion-ready",
+        "ad-design"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "brand_ui_game_interactive_assets"
+      ],
+      "output_type": "transparent_layered_svg_perception",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "community",
+        "creator_handle": "@GoogleCloud",
+        "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+        "via_collection": null,
+        "license_spdx": "NOASSERTION",
+        "sample_origin": "creator_source",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "google-cloud-4layer-parallax-game",
@@ -176,9 +361,7 @@
       "verification_status": "official_example",
       "title_en": "2.5D Game Key-Art Depth Decomposition (4 Parallax Plates)",
       "title_zh": "2.5D 游戏主视觉 4 景深图层拆解（自动修补桥拱背景）",
-      "category": "layer-decomposition",
       "mode": "layer-decomposition",
-      "endpoint_id": "google/nano-banana-3/layer-decomposition",
       "author": "@GoogleCloud",
       "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
       "published_at": "2026-12-08",
@@ -195,7 +378,39 @@
       ],
       "notes_en": "Groups small secondary props ('traveler and mossy cliff ledge') together so total plates stay within the 3–6 layer limit while reconstructing hidden bridge arches.",
       "notes_zh": "将人物与近景苔藓岩壁合并为一个图层，严格控制在 3–6 层上限内，同时完整补齐人物身后的石桥拱洞。",
-      "prompt": "Decompose this 16:9 adventure-game key art into 4 aligned depth layers for 2.5D parallax: Layer 1 clean inpainted golden sky, mountains, and valley with the bridge, traveler, and pine trees removed; Layer 2 transparent PNG of ONLY the ancient sandstone viaduct with the hidden stone arch behind the traveler reconstructed; Layer 3 transparent PNG of ONLY the traveler in the orange cloak and mossy cliff ledge; Layer 4 transparent PNG of ONLY the right-edge foreground pine tree and ferns. Keep exact original positions and scale."
+      "prompt": "Decompose this 16:9 adventure-game key art into 4 aligned depth layers for 2.5D parallax: Layer 1 clean inpainted golden sky, mountains, and valley with the bridge, traveler, and pine trees removed; Layer 2 transparent PNG of ONLY the ancient sandstone viaduct with the hidden stone arch behind the traveler reconstructed; Layer 3 transparent PNG of ONLY the traveler in the orange cloak and mossy cliff ledge; Layer 4 transparent PNG of ONLY the right-edge foreground pine tree and ferns. Keep exact original positions and scale.",
+      "tags_l3": [
+        "layer-decomposition",
+        "parallax",
+        "game-art",
+        "2.5d"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "brand_ui_game_interactive_assets"
+      ],
+      "output_type": "transparent_layered_svg_perception",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "community",
+        "creator_handle": "@GoogleCloud",
+        "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+        "via_collection": null,
+        "license_spdx": "NOASSERTION",
+        "sample_origin": "creator_source",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "google-cloud-svg-headphones-ad",
@@ -203,9 +418,7 @@
       "verification_status": "official_example",
       "title_en": "Editorial Headphones Campaign as Layered Editable SVG",
       "title_zh": "时尚耳机人物海报转可编辑活字分层 SVG",
-      "category": "editable-svg",
       "mode": "svg-layering",
-      "endpoint_id": "google/nano-banana-3/svg-layering",
       "author": "@GoogleCloud",
       "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
       "published_at": "2026-12-08",
@@ -222,7 +435,40 @@
       ],
       "notes_en": "Returns a hybrid layered SVG with live editable <text> nodes in #FAF5EE Google Sans Display alongside the untouched subject layer.",
       "notes_zh": "输出带活字 <text> 节点（#FAF5EE Google Sans Display）与人物背景独立图层的混合分层 SVG，后续改文案无需重新出图。",
-      "prompt": "Turn this editorial portrait wearing over-ear headphones into a layered 16:9 campaign ad with editable vector text layers. Left side in warm white (#FAF5EE) Google Sans Display: \"In your own world.\"; smaller subline beneath: \"Noise-canceling headphones\". Keep the subject, burgundy knit polo, armchair, lamp, vinyl shelves, and warm wood lighting untouched. No other text."
+      "prompt": "Turn this editorial portrait wearing over-ear headphones into a layered 16:9 campaign ad with editable vector text layers. Left side in warm white (#FAF5EE) Google Sans Display: \"In your own world.\"; smaller subline beneath: \"Noise-canceling headphones\". Keep the subject, burgundy knit polo, armchair, lamp, vinyl shelves, and warm wood lighting untouched. No other text.",
+      "tags_l3": [
+        "editable-svg",
+        "svg-layering",
+        "live-text",
+        "hex-color",
+        "campaign-ad"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "brand_ui_game_interactive_assets"
+      ],
+      "output_type": "transparent_layered_svg_perception",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "community",
+        "creator_handle": "@GoogleCloud",
+        "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+        "via_collection": null,
+        "license_spdx": "NOASSERTION",
+        "sample_origin": "creator_source",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "google-cloud-curved-can-label-wrap",
@@ -230,9 +476,7 @@
       "verification_status": "official_example",
       "title_en": "Curved Aluminum Can Label Wrap + Water Droplets (#E2F13B)",
       "title_zh": "平面标签物理贴合曲面易拉罐（#E2F13B + #1626C7 透视水珠）",
-      "category": "hex-brand-lock",
       "mode": "edit",
-      "endpoint_id": "google/nano-banana-3/edit",
       "author": "@GoogleCloud",
       "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
       "published_at": "2026-12-08",
@@ -249,7 +493,41 @@
       ],
       "notes_en": "Attaches image 1 (blank aluminum can) + image 2 (flat label artwork). Calling out exposed metal lid and surface condensation sells cylindrical realism.",
       "notes_zh": "image 1 传空白易拉罐、image 2 传平面标签设计稿；强调保留银色金属顶盖与水珠折射可大幅提升真实包裹感。",
-      "prompt": "Wrap the label from image 2 around the blank aluminum can in image 1 in satin #E2F13B ink with cobalt #1626C7 text, leaving the silver lid exposed and bending the wavy lettering under the water droplets."
+      "prompt": "Wrap the label from image 2 around the blank aluminum can in image 1 in satin #E2F13B ink with cobalt #1626C7 text, leaving the silver lid exposed and bending the wavy lettering under the water droplets.",
+      "tags_l3": [
+        "hex-brand-lock",
+        "packaging-wrap",
+        "hex-color",
+        "multi-ref",
+        "3d-surface"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "ecommerce_brand",
+        "marketers_growth"
+      ],
+      "tasks": [
+        "product_food_commercial"
+      ],
+      "output_type": "before_after_edit_tool",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "community",
+        "creator_handle": "@GoogleCloud",
+        "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+        "via_collection": null,
+        "license_spdx": "NOASSERTION",
+        "sample_origin": "creator_source",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "google-cloud-spanish-slide-localize",
@@ -257,9 +535,7 @@
       "verification_status": "official_example",
       "title_en": "In-Image Cloud UI Localization (English to Spanish Grid Slide)",
       "title_zh": "画面文字多语本地化：瑞士网格云平台幻灯片英转西",
-      "category": "ui-ad-typography",
       "mode": "edit",
-      "endpoint_id": "google/nano-banana-3/edit",
       "author": "@GoogleCloud",
       "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
       "published_at": "2026-12-08",
@@ -276,7 +552,40 @@
       ],
       "notes_en": "Quotes every translated string explicitly—including tiny hardware dial engravings—so accented characters render accurately without disturbing layout geometry.",
       "notes_zh": "把每段目标语言文本（含硬件旋钮小字铭文）全部加引号写死，确保重音符号与排版网格零破坏。",
-      "prompt": "Localize all English text on this Swiss-grid cloud platform slide into Spanish (\"PLATAFORMA CLOUD · 2026\", \"LANZA MÁS RÁPIDO. CERO CAÍDAS.\", \"12 ms red global · SLA 99.99%\", and the tiny printed \"RED GLOBAL\" label on the white anodized aluminum telemetry dial). Keep the drafting grid, vermilion rotary knob, and studio shadow identical."
+      "prompt": "Localize all English text on this Swiss-grid cloud platform slide into Spanish (\"PLATAFORMA CLOUD · 2026\", \"LANZA MÁS RÁPIDO. CERO CAÍDAS.\", \"12 ms red global · SLA 99.99%\", and the tiny printed \"RED GLOBAL\" label on the white anodized aluminum telemetry dial). Keep the drafting grid, vermilion rotary knob, and studio shadow identical.",
+      "tags_l3": [
+        "ui-ad-typography",
+        "localization",
+        "ui-text",
+        "keep-clause",
+        "official-guide"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "ads_posters_thumbnails"
+      ],
+      "output_type": "before_after_edit_tool",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "community",
+        "creator_handle": "@GoogleCloud",
+        "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+        "via_collection": null,
+        "license_spdx": "NOASSERTION",
+        "sample_origin": "creator_source",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "google-cloud-search-bean-to-bar",
@@ -284,9 +593,7 @@
       "verification_status": "official_example",
       "title_en": "Search-Grounded 5-Stage Chocolate Process Slide (Web Search On)",
       "title_zh": "联网检索驱动信息图：黑巧 Bean-to-Bar 五阶段温控流程页",
-      "category": "ui-ad-typography",
       "mode": "text-to-image",
-      "endpoint_id": "google/nano-banana-3",
       "author": "@GoogleCloud",
       "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
       "published_at": "2026-12-08",
@@ -303,7 +610,40 @@
       ],
       "notes_en": "Enable enable_web_search=true. Uses Google's Search Grounding formula [Source] + [What to pull] + [Visual format]. Always double-check factual numbers before publishing.",
       "notes_zh": "需开启 enable_web_search=true。采用官方联网信息图公式 [数据来源]+[提取事实]+[视觉版式]，发布前务必人工复核温度与时间数据。",
-      "prompt": "Search for typical fermentation, roasting, conching, and tempering times and temperatures for single-origin dark chocolate, then design a 16:9 five-stage process slide titled \"BEAN TO BAR\" with rounded photo cards and verified timings and temperatures beneath each stage."
+      "prompt": "Search for typical fermentation, roasting, conching, and tempering times and temperatures for single-origin dark chocolate, then design a 16:9 five-stage process slide titled \"BEAN TO BAR\" with rounded photo cards and verified timings and temperatures beneath each stage.",
+      "tags_l3": [
+        "ui-ad-typography",
+        "web-search",
+        "infographic",
+        "grounding",
+        "factual"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "ads_posters_thumbnails"
+      ],
+      "output_type": "single_image",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "community",
+        "creator_handle": "@GoogleCloud",
+        "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+        "via_collection": null,
+        "license_spdx": "NOASSERTION",
+        "sample_origin": "creator_source",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "google-devguide-bubble-style-streetwear",
@@ -311,9 +651,7 @@
       "verification_status": "official_example",
       "title_en": "35mm Streetwear Photography with Silhouette Bubble Typography",
       "title_zh": "35mm 街拍人像与沿身体轮廓弯曲的白色气泡立体字「STYLE」",
-      "category": "ui-ad-typography",
       "mode": "text-to-image",
-      "endpoint_id": "google/nano-banana-3",
       "author": "@GoogleCloud",
       "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3",
       "published_at": "2026-12-08",
@@ -330,7 +668,40 @@
       ],
       "notes_en": "Official Developer's Guide prompt showing spatial awareness: curved white bubble lines wrap around the subject silhouette while leaving negative space on the right.",
       "notes_zh": "出自 Google 开发者指南的官方样例：利用空间感知让气泡文字严格贴合人物左侧轮廓弯曲，同时在右侧保留干净构图呼吸空间。",
-      "prompt": "Grainy street photography. A woman in large dark sunglasses strides down a rain-slicked city sidewalk in late afternoon, dark overcoat with the collar up, scarf trailing. Shot on a 35mm lens at chest height with a slow panned exposure. She sits left of frame, walking into open space. Large white pillowy bubble lines curve around her to trace her silhouette. Along the lines, the word STYLE appears once along her silhouette in the same inflated white bubble lettering."
+      "prompt": "Grainy street photography. A woman in large dark sunglasses strides down a rain-slicked city sidewalk in late afternoon, dark overcoat with the collar up, scarf trailing. Shot on a 35mm lens at chest height with a slow panned exposure. She sits left of frame, walking into open space. Large white pillowy bubble lines curve around her to trace her silhouette. Along the lines, the word STYLE appears once along her silhouette in the same inflated white bubble lettering.",
+      "tags_l3": [
+        "ui-ad-typography",
+        "typography",
+        "street-fashion",
+        "35mm",
+        "editorial"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "ads_posters_thumbnails"
+      ],
+      "output_type": "single_image",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "community",
+        "creator_handle": "@GoogleCloud",
+        "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3",
+        "via_collection": null,
+        "license_spdx": "NOASSERTION",
+        "sample_origin": "creator_source",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "google-devguide-vibe-magazine-svg",
@@ -338,9 +709,7 @@
       "verification_status": "official_example",
       "title_en": "VIBE Magazine Cover as Layered SVG with Two Locked Subtitles",
       "title_zh": "《VIBE》杂志冬季刊封面（分层 SVG 活字排版）",
-      "category": "editable-svg",
       "mode": "svg-layering",
-      "endpoint_id": "google/nano-banana-3/svg-layering",
       "author": "@GoogleCloud",
       "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3",
       "published_at": "2026-12-08",
@@ -357,7 +726,40 @@
       ],
       "notes_en": "Pairs an attached style-guide image with svg-layering and strictly bans hallucinated magazine barcode/filler lines by forbidding any text outside the 2 subtitles.",
       "notes_zh": "搭配参考风格图调用 svg-layering，显式禁用除主标题与两条副标题外的一切杂志杂乱填充字。",
-      "prompt": "Generate a winter issue cover for VIBE magazine based on the style guide. The cover should feature a sketch illustration of a person wearing a winter coat. Aside from the VIBE title, include only these two subtitles with no other text: WARMTH MEETS WILD: Winter's New Palette and BOLD & BEAUTIFUL: The Return of Statement Patterns."
+      "prompt": "Generate a winter issue cover for VIBE magazine based on the style guide. The cover should feature a sketch illustration of a person wearing a winter coat. Aside from the VIBE title, include only these two subtitles with no other text: WARMTH MEETS WILD: Winter's New Palette and BOLD & BEAUTIFUL: The Return of Statement Patterns.",
+      "tags_l3": [
+        "editable-svg",
+        "svg-layering",
+        "magazine-cover",
+        "style-guide",
+        "editorial"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "brand_ui_game_interactive_assets"
+      ],
+      "output_type": "transparent_layered_svg_perception",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "community",
+        "creator_handle": "@GoogleCloud",
+        "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3",
+        "via_collection": null,
+        "license_spdx": "NOASSERTION",
+        "sample_origin": "creator_source",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "deepmind-snells-law-caustic-optics",
@@ -365,9 +767,7 @@
       "verification_status": "official_example",
       "title_en": "Snell's Law Glass Refraction & Spectral Caustics (Coordinate-Locked)",
       "title_zh": "斯涅尔定律水杯折射与桌面光谱焦散物理摄影（坐标锁定版）",
-      "category": "ecommerce-kdp",
       "mode": "text-to-image",
-      "endpoint_id": "google/nano-banana-3",
       "author": "@GoogleDeepMind",
       "source_url": "https://deepmind.google/models/nano-banana/nano-banana-3/",
       "published_at": "2026-12-08",
@@ -384,7 +784,41 @@
       ],
       "notes_en": "DeepMind's flagship physics showcase demonstrates how explicit x=..%, y=..% canvas coordinates anchor transparent glass refraction and caustic shadows.",
       "notes_zh": "Google DeepMind 官网物理光学标杆提示词：展示如何用精确的 x/y 百分比坐标锚定玻璃器皿折射、半月液面与桌面高光焦散。",
-      "prompt": "16:9 widescreen crisp 0-degree tabletop-level optical-physics photograph captured on an 85mm medium-format lens in blazing bright sunlit morning kitchen light, turning the simplest high-school Snell's Law refraction demo—a yellow pencil resting in a clear glass of water—into dazzling museum-grade crystal optics. Follow this exact spatial layout: anchored crisply off-center left across x=18-50%, y=10-86% stands a tall cylindrical crystal-clear smooth thin-walled borosilicate drinking glass resting flush on a bright sunlit snow-white woven linen tabletop (y=72-100%) against a luminous airy pale sky-white sunlit plaster backdrop (y=0-74%). Filled cleanly to mid-height at y=46% with crystal-clear water topped by a gleaming silver-bright concave surface meniscus and tiny sparkling micro-bubbles clinging along the inner glass wall, the glass holds one bright classic hexagonal canary-yellow wooden pencil with pink rubber eraser and sharpened graphite tip leaning diagonally from upper-left (x=14%, y=6%) down into lower-right inside the glass (x=44%, y=80%)! Right across the gleaming water boundary at y=46%, authentic Snell's Law optical refraction visibly snaps and shifts the submerged lower half of the yellow pencil starkly sideways and magnifies its width cleanly inside the curved cylindrical water lens! Projected dynamically across the entire bright open right half of the white linen cloth (x=48-100%, y=64-98%), sunlight focused through the cylindrical water glass paints a dazzling crisp bright optical caustic—twin blazing pearlescent-white curving light arcs fringed softly with subtle prismatic cyan and warm amber spectral dispersion edges! Direct blazing morning sunlight from upper-left at 10 o'clock illuminates the crystal glass, bright yellow wood grain, and luminous caustic wings with radiant high-key clarity. Overall contrast is crisp, luminous everyday optical elegance."
+      "prompt": "16:9 widescreen crisp 0-degree tabletop-level optical-physics photograph captured on an 85mm medium-format lens in blazing bright sunlit morning kitchen light, turning the simplest high-school Snell's Law refraction demo—a yellow pencil resting in a clear glass of water—into dazzling museum-grade crystal optics. Follow this exact spatial layout: anchored crisply off-center left across x=18-50%, y=10-86% stands a tall cylindrical crystal-clear smooth thin-walled borosilicate drinking glass resting flush on a bright sunlit snow-white woven linen tabletop (y=72-100%) against a luminous airy pale sky-white sunlit plaster backdrop (y=0-74%). Filled cleanly to mid-height at y=46% with crystal-clear water topped by a gleaming silver-bright concave surface meniscus and tiny sparkling micro-bubbles clinging along the inner glass wall, the glass holds one bright classic hexagonal canary-yellow wooden pencil with pink rubber eraser and sharpened graphite tip leaning diagonally from upper-left (x=14%, y=6%) down into lower-right inside the glass (x=44%, y=80%)! Right across the gleaming water boundary at y=46%, authentic Snell's Law optical refraction visibly snaps and shifts the submerged lower half of the yellow pencil starkly sideways and magnifies its width cleanly inside the curved cylindrical water lens! Projected dynamically across the entire bright open right half of the white linen cloth (x=48-100%, y=64-98%), sunlight focused through the cylindrical water glass paints a dazzling crisp bright optical caustic—twin blazing pearlescent-white curving light arcs fringed softly with subtle prismatic cyan and warm amber spectral dispersion edges! Direct blazing morning sunlight from upper-left at 10 o'clock illuminates the crystal glass, bright yellow wood grain, and luminous caustic wings with radiant high-key clarity. Overall contrast is crisp, luminous everyday optical elegance.",
+      "tags_l3": [
+        "ecommerce-kdp",
+        "optical-physics",
+        "spatial-layout",
+        "caustics",
+        "product-optics"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "ecommerce_brand",
+        "marketers_growth"
+      ],
+      "tasks": [
+        "product_food_commercial"
+      ],
+      "output_type": "single_image",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "community",
+        "creator_handle": "@GoogleDeepMind",
+        "source_url": "https://deepmind.google/models/nano-banana/nano-banana-3/",
+        "via_collection": null,
+        "license_spdx": "NOASSERTION",
+        "sample_origin": "creator_source",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "deepmind-pamukkale-cut-paper-relief",
@@ -392,9 +826,7 @@
       "verification_status": "official_example",
       "title_en": "Pamukkale 3D Layered Cut-Paper Topographic Macro Relief",
       "title_zh": "棉花堡 3D 多层模切卡纸微距地形浮雕摄影",
-      "category": "ui-ad-typography",
       "mode": "text-to-image",
-      "endpoint_id": "google/nano-banana-3",
       "author": "@GoogleDeepMind",
       "source_url": "https://deepmind.google/models/nano-banana/nano-banana-3/",
       "published_at": "2026-12-08",
@@ -411,7 +843,40 @@
       ],
       "notes_en": "Shows Nano Banana 3's granular physical material control—specifying 1-2mm cardstock edges, directional upper-left studio shadows, and zero-sky edge-to-edge fill.",
       "notes_zh": "展示 NB3 对微距实体材质与叠层阴影的把控力：精确规定 1–2mm 卡纸边缘厚度、左上角硬光微影与无天空满画幅构图。",
-      "prompt": "16:9 widescreen macro studio photograph of an intricate, physical 3D layered cut-paper architectural and topographic relief sculpture depicting the cascading travertine terraces of Pamukkale, Turkey, from a steep 45-degree downward aerial angle with zero sky so sculpted basins fill 100% of the canvas edge-to-edge. Follow this exact spatial layout: sweeping diagonally across the frame from upper-left to lower-right cascade dozens of organically scalloped oval and crescent-shaped mineral pools connected by curving stepped terrace rims, narrow walkways, and flowing mineral ledges. Build every terrace, ridge, and foreground slope from hundreds of precision-die-cut layers of thick matte warm ivory, alabaster-cream, and chalk-white cardstock stacked like topographic contour strata with crisp visible 1-2mm paper edges, while steep cylindrical basin walls drape downward in finely pleated, fluted vertical paper-curtain ribs resembling carved stalactites. Form the recessed pool interiors from concentric descending stepped paper contour rings in graduated matte oceanic teal, deep slate-turquoise, seafoam-aqua, and pale mint-teal—deepest dark teal at the pool centers stepping outward to lighter aqua rims. Illuminate with crisp directional morning studio lighting from the upper-left, casting sharp realistic miniature physical shadows between every stacked cardstock contour edge, deep into the tiered pool basins, and beneath fluted overhangs, highlighting tactile matte paper fiber and razor-sharp paper-engineering craft."
+      "prompt": "16:9 widescreen macro studio photograph of an intricate, physical 3D layered cut-paper architectural and topographic relief sculpture depicting the cascading travertine terraces of Pamukkale, Turkey, from a steep 45-degree downward aerial angle with zero sky so sculpted basins fill 100% of the canvas edge-to-edge. Follow this exact spatial layout: sweeping diagonally across the frame from upper-left to lower-right cascade dozens of organically scalloped oval and crescent-shaped mineral pools connected by curving stepped terrace rims, narrow walkways, and flowing mineral ledges. Build every terrace, ridge, and foreground slope from hundreds of precision-die-cut layers of thick matte warm ivory, alabaster-cream, and chalk-white cardstock stacked like topographic contour strata with crisp visible 1-2mm paper edges, while steep cylindrical basin walls drape downward in finely pleated, fluted vertical paper-curtain ribs resembling carved stalactites. Form the recessed pool interiors from concentric descending stepped paper contour rings in graduated matte oceanic teal, deep slate-turquoise, seafoam-aqua, and pale mint-teal—deepest dark teal at the pool centers stepping outward to lighter aqua rims. Illuminate with crisp directional morning studio lighting from the upper-left, casting sharp realistic miniature physical shadows between every stacked cardstock contour edge, deep into the tiered pool basins, and beneath fluted overhangs, highlighting tactile matte paper fiber and razor-sharp paper-engineering craft.",
+      "tags_l3": [
+        "ui-ad-typography",
+        "cut-paper",
+        "tactile-texture",
+        "macro-studio",
+        "materiality"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "ads_posters_thumbnails"
+      ],
+      "output_type": "single_image",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "community",
+        "creator_handle": "@GoogleDeepMind",
+        "source_url": "https://deepmind.google/models/nano-banana/nano-banana-3/",
+        "via_collection": null,
+        "license_spdx": "NOASSERTION",
+        "sample_origin": "creator_source",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "flaviocopes-moka-pot-hex-recolor",
@@ -419,9 +884,7 @@
       "verification_status": "community_tested",
       "title_en": "Multi-Turn Cobalt HEX (#0000EE) Moka Pot Repaint on Preserved RGBA",
       "title_zh": "保留透明 Alpha 通道的多轮钴蓝 HEX（#0000EE）摩卡壶改色实测",
-      "category": "hex-brand-lock",
       "mode": "edit",
-      "endpoint_id": "google/nano-banana-3/edit",
       "author": "@flaviocopes",
       "source_url": "https://flaviocopes.com/nano-banana-3/",
       "published_at": "2026-12-09",
@@ -438,7 +901,41 @@
       ],
       "notes_en": "Tested live by Flavio Copes on v1beta API (~15s wall time, ~$0.040 est): Turn 2 held 71.0% transparent pixels while changing only metallic finish to #0000EE and adding a brushed brass knob.",
       "notes_zh": "Flavio Copes 于 Gemini v1beta API 实测通过（1K 耗时约 15 秒）：第 2 轮精确锁定 71.0% 透明像素、手柄与轮廓不变，仅将壶身改为 #0000EE 钴蓝与黄铜顶钮。",
-      "prompt": "Repaint the metallic body of the moka pot in matte cobalt blue (#0000EE) with a brushed brass knob on top of the lid. Keep the exact silhouette, proportions, handle, and transparent background."
+      "prompt": "Repaint the metallic body of the moka pot in matte cobalt blue (#0000EE) with a brushed brass knob on top of the lid. Keep the exact silhouette, proportions, handle, and transparent background.",
+      "tags_l3": [
+        "hex-brand-lock",
+        "rgba",
+        "hex-color",
+        "multi-turn",
+        "verified-api-run"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "ecommerce_brand",
+        "marketers_growth"
+      ],
+      "tasks": [
+        "product_food_commercial"
+      ],
+      "output_type": "before_after_edit_tool",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "community",
+        "creator_handle": "@flaviocopes",
+        "source_url": "https://flaviocopes.com/nano-banana-3/",
+        "via_collection": null,
+        "license_spdx": "NOASSERTION",
+        "sample_origin": "creator_source",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "flaviocopes-cinque-terre-4layers",
@@ -446,9 +943,7 @@
       "verification_status": "community_tested",
       "title_en": "Cinque Terre Poster 4-Layer Registered PNG Decomposition",
       "title_zh": "五渔村海报 4 层全画幅对齐拆解（实测约 50s · 4,480 图像 Token）",
-      "category": "layer-decomposition",
       "mode": "layer-decomposition",
-      "endpoint_id": "google/nano-banana-3/layer-decomposition",
       "author": "@flaviocopes",
       "source_url": "https://flaviocopes.com/nano-banana-3/",
       "published_at": "2026-12-09",
@@ -465,7 +960,39 @@
       ],
       "notes_en": "Live API test observed 4,258 thinking tokens + 4x1,120 output image tokens (~$0.168 Google est, ~50s). Critical tip: do NOT force background='transparent' or Layer 0 fails to inpaint.",
       "notes_zh": "社区 API 实测（约 50 秒，输出 1 张修补背景+3 张透明 RGBA 前景）：切记不要在图层拆解时强制传 background='transparent'，否则 Layer 0 背景修补会变透明。",
-      "prompt": "Decompose this image into 4 separate full-canvas registered layers (do not re-center, enlarge, or crop any layer): (1) clean background sea and sky with foreground objects removed, (2) the terracotta cliffside houses isolated on a transparent background, (3) the yellow wooden fishing boat isolated on a transparent background, and (4) the CINQUE TERRE title lettering isolated on a transparent background."
+      "prompt": "Decompose this image into 4 separate full-canvas registered layers (do not re-center, enlarge, or crop any layer): (1) clean background sea and sky with foreground objects removed, (2) the terracotta cliffside houses isolated on a transparent background, (3) the yellow wooden fishing boat isolated on a transparent background, and (4) the CINQUE TERRE title lettering isolated on a transparent background.",
+      "tags_l3": [
+        "layer-decomposition",
+        "high-thinking",
+        "verified-api-run",
+        "poster"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "brand_ui_game_interactive_assets"
+      ],
+      "output_type": "transparent_layered_svg_perception",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "community",
+        "creator_handle": "@flaviocopes",
+        "source_url": "https://flaviocopes.com/nano-banana-3/",
+        "via_collection": null,
+        "license_spdx": "NOASSERTION",
+        "sample_origin": "creator_source",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "roos-4turn-room-to-4k-upscale",
@@ -473,9 +1000,7 @@
       "verification_status": "community_tested",
       "title_en": "3-Turn Interior Staging Sequence + Final 4K Upscale Discipline",
       "title_zh": "低成本多轮家装搭建（1K 连续加软装后终版升 4K）",
-      "category": "upsample-perception",
       "mode": "upsample",
-      "endpoint_id": "google/nano-banana-3/upsample",
       "author": "@roosnewsletter",
       "source_url": "https://roo.beehiiv.com/p/nano-banana-3-prompts",
       "published_at": "2026-12-08",
@@ -492,7 +1017,40 @@
       ],
       "notes_en": "Roo's Newsletter workflow: draft room + green velvet sofa + brass lamp across 1K turns (~$0.0336/turn Google), then send the approved 2K/master image to upsample (no text prompt parameter on fal upsample).",
       "notes_zh": "先在 1K 分辨率用「单轮只加一物+Keep Clause」低成本搭好硬装、绿丝绒沙发与黄铜落地灯，最后把定稿图送入 upsample 端点升 4K（注意 fal upsample 不接收文本 prompt）。",
-      "prompt": "[Workflow Master -> Upsample 4K] Step 1 (1K text-to-image): An empty modern living room, white walls, oak floor, large window on the left, eye-level camera. Step 2 (1K edit): Add a green velvet sofa against the back wall. Keep the room, window, floor and camera angle unchanged. Step 3 (1K edit): Add a brass floor lamp to the right of the sofa, switched on, warm light. Keep the sofa, room and camera angle unchanged. Step 4 (upsample to 4K): Submit the approved master URL in image_urls with resolution='4K' and zero prompt overrides."
+      "prompt": "[Workflow Master -> Upsample 4K] Step 1 (1K text-to-image): An empty modern living room, white walls, oak floor, large window on the left, eye-level camera. Step 2 (1K edit): Add a green velvet sofa against the back wall. Keep the room, window, floor and camera angle unchanged. Step 3 (1K edit): Add a brass floor lamp to the right of the sofa, switched on, warm light. Keep the sofa, room and camera angle unchanged. Step 4 (upsample to 4K): Submit the approved master URL in image_urls with resolution='4K' and zero prompt overrides.",
+      "tags_l3": [
+        "upsample-perception",
+        "multi-turn",
+        "upsample",
+        "interior",
+        "cost-control"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "image_editing_restoration_localization"
+      ],
+      "output_type": "single_image",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "community",
+        "creator_handle": "@roosnewsletter",
+        "source_url": "https://roo.beehiiv.com/p/nano-banana-3-prompts",
+        "via_collection": null,
+        "license_spdx": "NOASSERTION",
+        "sample_origin": "creator_source",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "sloosh-candid-phone-kitchen-portrait",
@@ -500,9 +1058,7 @@
       "verification_status": "community_tested",
       "title_en": "Anti-Plastic Candid Phone Snapshot (Structured Field Labels)",
       "title_zh": "去 AI 味真实手机抓拍人像（结构化标签 + 明确瑕疵指令）",
-      "category": "object-isolation-edit",
       "mode": "text-to-image",
-      "endpoint_id": "google/nano-banana-3",
       "author": "@sloosh_ai",
       "source_url": "https://sloosh.ai/blog/nano-banana-3-prompting-guide",
       "published_at": "2026-12-08",
@@ -519,7 +1075,40 @@
       ],
       "notes_en": "Field-tested by Sloosh on Dec 8 2026: labeling PHOTO / PERSON / PLACE / LIGHT / CAMERA / AVOID isolates variables and prevents plastic studio smoothing.",
       "notes_zh": "Sloosh 于 12 月 8 日实测发布：用分段标签隔离主体、光影与相机微小瑕疵（歪斜构图、手部微糊），有效消除 AI 棚拍塑料感。",
-      "prompt": "PHOTO: a candid phone picture, 4:5, taken by a friend.\nPERSON: a man in his sixties with a grey beard, laughing mid-sentence, flour on one cheek.\nPLACE: a small home kitchen on a rainy afternoon, dough on a worn wooden table.\nLIGHT: flat grey daylight from one window on the left. No flash.\nCAMERA: held slightly crooked, a little blur on his moving hand, fine grain.\nAVOID: smooth skin, studio lighting, posed smile, text, logos."
+      "prompt": "PHOTO: a candid phone picture, 4:5, taken by a friend.\nPERSON: a man in his sixties with a grey beard, laughing mid-sentence, flour on one cheek.\nPLACE: a small home kitchen on a rainy afternoon, dough on a worn wooden table.\nLIGHT: flat grey daylight from one window on the left. No flash.\nCAMERA: held slightly crooked, a little blur on his moving hand, fine grain.\nAVOID: smooth skin, studio lighting, posed smile, text, logos.",
+      "tags_l3": [
+        "object-isolation-edit",
+        "photorealism",
+        "candid",
+        "anti-plastic",
+        "portrait"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "image_editing_restoration_localization"
+      ],
+      "output_type": "single_image",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "community",
+        "creator_handle": "@sloosh_ai",
+        "source_url": "https://sloosh.ai/blog/nano-banana-3-prompting-guide",
+        "via_collection": null,
+        "license_spdx": "NOASSERTION",
+        "sample_origin": "creator_source",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "plykit-nb3-ecom-rgba-product-cutout",
@@ -527,9 +1116,7 @@
       "verification_status": "plykit_live_rendered",
       "title_en": "Product Studio Native RGBA Cutout (Interior Handle Alpha & Contact Shadow)",
       "title_zh": "商拍工坊原生 RGBA 透明商品抠图（含手柄内孔透明与柔接触影）",
-      "category": "rgba-cutouts",
       "mode": "segment",
-      "endpoint_id": "google/nano-banana-3/segment",
       "author": "@plykitai",
       "source_url": "https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-ecom-rgba-product-cutout",
       "published_at": "2026-12-09",
@@ -547,7 +1134,40 @@
       "notes_en": "Plykit-authored blueprint (pending live NB3 render verification). Uses segment endpoint with placement='centered' and explicit interior-gap transparency rules for bags/mugs.",
       "notes_zh": "Plykit 原创商用工作流蓝图（待 NB3 正式接入后实测出图）。调用 segment 端点与 placement='centered'，强制要求手柄内孔保持透明并输出微弱接地接触影。",
       "prompt": "Extract the primary foreground product (insulated ceramic travel tumbler with curved handle) from the lifestyle countertop photo onto a true 4-channel RGBA transparent background. Keep the interior space inside the handle completely transparent with crisp alpha edges, preserve every printed label character and metallic sheen identically, include only a subtle semi-transparent contact shadow directly beneath the base, and remove all tabletop props and background walls.",
-      "preview_asset": "assets/renders/nb3-segment-cutout-1x1.webp"
+      "preview_asset": "assets/renders/nb3-segment-cutout-1x1.webp",
+      "tags_l3": [
+        "rgba-cutouts",
+        "plykit-blueprint",
+        "product-studio",
+        "rgba",
+        "ecommerce"
+      ],
+      "visual_evidence": "existing_lab_render",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "brand_ui_game_interactive_assets"
+      ],
+      "output_type": "transparent_layered_svg_perception",
+      "visual_ready": true,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": true,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "original",
+        "creator_handle": "@plykitai",
+        "source_url": "https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-ecom-rgba-product-cutout",
+        "via_collection": null,
+        "license_spdx": "MIT",
+        "sample_origin": "lab_render",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "plykit-nb3-ecom-hex-sku-variants",
@@ -555,9 +1175,7 @@
       "verification_status": "plykit_live_rendered",
       "title_en": "E-Commerce SKU HEX Colorway Lock (#1E3A8A -> #0F766E) with Label Lock",
       "title_zh": "电商多色 SKU 一键换色（严格锁定品牌 HEX 色号与瓶身小字标签）",
-      "category": "hex-brand-lock",
       "mode": "edit",
-      "endpoint_id": "google/nano-banana-3/edit",
       "author": "@plykitai",
       "source_url": "https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-ecom-hex-sku-variants",
       "published_at": "2026-12-09",
@@ -575,7 +1193,41 @@
       "notes_en": "Plykit-authored blueprint (pending live NB3 render verification). Targets Product Studio colorway expansion: changes only outer matte shell to HEX #0F766E while locking bottle typography.",
       "notes_zh": "Plykit 原创商用蓝图（待实测）。面向电商多 SKU 铺货：仅将瓶身/外壳替换至深松石绿 #0F766E，严格锁死高光、压纹与正面全部印刷小字。",
       "prompt": "Recolor ONLY the anodized matte aluminum bottle body to exact HEX #0F766E (deep pine teal) while preserving the exact specular highlight curve and brushed finish. Keep the matte black pump nozzle, every line of white serif and sans-serif packaging typography, the travertine stone plinth, studio softbox lighting, cast shadow, and 3:4 camera framing 100% identical. Change nothing else.",
-      "preview_asset": "assets/renders/nb3-hex-recolor-1x1.webp"
+      "preview_asset": "assets/renders/nb3-hex-recolor-1x1.webp",
+      "tags_l3": [
+        "hex-brand-lock",
+        "plykit-blueprint",
+        "hex-color",
+        "sku-variant",
+        "label-lock"
+      ],
+      "visual_evidence": "existing_lab_render",
+      "roles": [
+        "ecommerce_brand",
+        "marketers_growth"
+      ],
+      "tasks": [
+        "product_food_commercial"
+      ],
+      "output_type": "before_after_edit_tool",
+      "visual_ready": true,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": true,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "original",
+        "creator_handle": "@plykitai",
+        "source_url": "https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-ecom-hex-sku-variants",
+        "via_collection": null,
+        "license_spdx": "MIT",
+        "sample_origin": "lab_render",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "plykit-nb3-marketing-svg-ad-pack",
@@ -583,9 +1235,7 @@
       "verification_status": "plykit_live_rendered",
       "title_en": "Marketing Studio 4:5 Hybrid Layered SVG Ad (Live Headline, Price & CTA)",
       "title_zh": "营销工坊 4:5 活字分层 SVG 广告图（标题、价格角标与按钮均可零积分再编辑）",
-      "category": "editable-svg",
       "mode": "svg-layering",
-      "endpoint_id": "google/nano-banana-3/svg-layering",
       "author": "@plykitai",
       "source_url": "https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-marketing-svg-ad-pack",
       "published_at": "2026-12-09",
@@ -603,7 +1253,40 @@
       "notes_en": "Plykit-authored blueprint (pending live NB3 render verification). Pairs with Marketing Studio's zero-credit text-edit workflow; remember svg-layering returns hybrid SVG (~2-3MB) with embedded raster + live <text>.",
       "notes_zh": "Plykit 原创商用蓝图（待实测）。精准对齐 Marketing Studio「底图只生成一次、改字改价 0 积分」架构；注意对输出 SVG 做资源提取优化后再上线。",
       "prompt": "Generate a 4:5 social performance ad as a self-contained layered SVG with live editable <text> elements and separate named <g> groups using the attached product photo as the centered hero object on a clean #FAF8F5 studio backdrop. Top third centered headline in Inter Bold #111827: \"MORNING RITUAL, REFINED\". Upper-right price pill in #E04A26 with #FFFFFF text: \"SAVE 20%\". Bottom centered pill button in #111827 with #FFFFFF text: \"Shop Starter Kit\". Keep the product pixels untouched inside their own group and include natural soft tabletop contact shadows beneath the product. No other text.",
-      "preview_asset": "assets/renders/nb3-svg-ad-4x5.webp"
+      "preview_asset": "assets/renders/nb3-svg-ad-4x5.webp",
+      "tags_l3": [
+        "editable-svg",
+        "plykit-blueprint",
+        "marketing-studio",
+        "svg-layering",
+        "live-text"
+      ],
+      "visual_evidence": "existing_lab_render",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "brand_ui_game_interactive_assets"
+      ],
+      "output_type": "transparent_layered_svg_perception",
+      "visual_ready": true,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": true,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "original",
+        "creator_handle": "@plykitai",
+        "source_url": "https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-marketing-svg-ad-pack",
+        "via_collection": null,
+        "license_spdx": "MIT",
+        "sample_origin": "lab_render",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "plykit-nb3-ad-4layer-decompose",
@@ -611,9 +1294,7 @@
       "verification_status": "authored_blueprint_pending_render",
       "title_en": "Finished Ad 4-Layer Decomposition for Safe-Zone Reframing (4:5 -> 9:16)",
       "title_zh": "成品静态广告 4 层自动拆解（用于 4:5 转 9:16 安全区重构与视频动画）",
-      "category": "layer-decomposition",
       "mode": "layer-decomposition",
-      "endpoint_id": "google/nano-banana-3/layer-decomposition",
       "author": "@plykitai",
       "source_url": "https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-ad-4layer-decompose",
       "published_at": "2026-12-09",
@@ -630,7 +1311,39 @@
       ],
       "notes_en": "Plykit-authored blueprint (pending live NB3 render verification). Splits an existing flat ad into 4 registered layers so Marketing Studio or video editors can animate or reframe 9:16 safe zones.",
       "notes_zh": "Plykit 原创商用蓝图（待实测）。将扁平广告稿拆为 4 层全画幅对齐图，方便后续无损适配 9:16 竖屏安全区或直接送入图生视频做动效。",
-      "prompt": "Decompose this flat e-commerce promotional graphic into 4 exact full-canvas registered PNG layers without cropping or resizing any layer: Layer 0 clean inpainted background surface with all foreground products, badges, and text completely removed and filled naturally; Layer 1 transparent RGBA layer containing ONLY the foreground product bottle and its cap; Layer 2 transparent RGBA layer containing ONLY the geometric decorative pedestal and botanical props; Layer 3 transparent RGBA layer containing ONLY all headline, badge, and price typography with hidden characters behind the bottle restored."
+      "prompt": "Decompose this flat e-commerce promotional graphic into 4 exact full-canvas registered PNG layers without cropping or resizing any layer: Layer 0 clean inpainted background surface with all foreground products, badges, and text completely removed and filled naturally; Layer 1 transparent RGBA layer containing ONLY the foreground product bottle and its cap; Layer 2 transparent RGBA layer containing ONLY the geometric decorative pedestal and botanical props; Layer 3 transparent RGBA layer containing ONLY all headline, badge, and price typography with hidden characters behind the bottle restored.",
+      "tags_l3": [
+        "layer-decomposition",
+        "plykit-blueprint",
+        "safe-zone",
+        "recompose"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "brand_ui_game_interactive_assets"
+      ],
+      "output_type": "transparent_layered_svg_perception",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "original",
+        "creator_handle": "@plykitai",
+        "source_url": "https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-ad-4layer-decompose",
+        "via_collection": null,
+        "license_spdx": "MIT",
+        "sample_origin": "authored_blueprint",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "plykit-nb3-mask-packaging-proof",
@@ -638,9 +1351,7 @@
       "verification_status": "authored_blueprint_pending_render",
       "title_en": "Hard-Mask Background Restage (100% Pixel-Locked Product Label)",
       "title_zh": "二值硬遮罩商拍换景（100% 锁定商品原像素与微距小字不重绘）",
-      "category": "object-isolation-edit",
       "mode": "edit",
-      "endpoint_id": "google/nano-banana-3/edit",
       "author": "@plykitai",
       "source_url": "https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-mask-packaging-proof",
       "published_at": "2026-12-09",
@@ -657,7 +1368,40 @@
       ],
       "notes_en": "Plykit-authored blueprint (pending live NB3 render verification). Protects sensitive skincare/supplement labels by keeping the product inside black mask pixels (<=127) and staging only white mask pixels.",
       "notes_zh": "Plykit 原创商用蓝图（待实测）。通过二值遮罩把护肤品/保健品微距小字锁在黑色保留区，仅重绘白色背景区域与台面物理接触影。",
-      "prompt": "Replace ONLY the white-masked background area around the skincare serum bottle with a sunlit minimalist bathroom vanity of honed cream limestone, soft morning window light entering from upper-left, and a natural crisp contact shadow directly beneath the bottle base. Keep the black-masked glass dropper bottle, foil seal, and all fine ingredient text 100% pixel-identical with zero distortion."
+      "prompt": "Replace ONLY the white-masked background area around the skincare serum bottle with a sunlit minimalist bathroom vanity of honed cream limestone, soft morning window light entering from upper-left, and a natural crisp contact shadow directly beneath the bottle base. Keep the black-masked glass dropper bottle, foil seal, and all fine ingredient text 100% pixel-identical with zero distortion.",
+      "tags_l3": [
+        "object-isolation-edit",
+        "plykit-blueprint",
+        "binary-mask",
+        "label-preservation",
+        "product-studio"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "image_editing_restoration_localization"
+      ],
+      "output_type": "before_after_edit_tool",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "original",
+        "creator_handle": "@plykitai",
+        "source_url": "https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-mask-packaging-proof",
+        "via_collection": null,
+        "license_spdx": "MIT",
+        "sample_origin": "authored_blueprint",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "plykit-nb3-kdp-coloring-300dpi",
@@ -665,9 +1409,7 @@
       "verification_status": "plykit_live_rendered",
       "title_en": "Amazon KDP Clean Black-Ink Coloring Interior (Zero Grayscale Shading)",
       "title_zh": "Amazon KDP 涂色书纯净黑白线稿内页（零灰阶阴影 · 适配 4K 300 DPI 打印）",
-      "category": "ecommerce-kdp",
       "mode": "text-to-image",
-      "endpoint_id": "google/nano-banana-3",
       "author": "@plykitai",
       "source_url": "https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-kdp-coloring-300dpi",
       "published_at": "2026-12-09",
@@ -685,7 +1427,41 @@
       "notes_en": "Plykit-authored blueprint (pending live NB3 render verification). Draft at 1K/2K then upsample to 4K for 300+ DPI 8.5x11 KDP interior printing without grey muddiness.",
       "notes_zh": "Plykit 原创商用蓝图（待实测）。严格禁止灰度填充与网点，确保线条完全闭合便于上色；定稿后升至 4K 即可满足 Amazon KDP 8.5×11 英寸 300 DPI 印刷要求。",
       "prompt": "Black-and-white adult coloring book interior page illustration, 3:4 portrait trim with generous clean white outer page margins. Subject: a cozy enchanted apothecary greenhouse filled with labeled botanical apothecary jars, hanging terracotta planters, climbing ivy vines, and a sleeping tabby cat on a wooden potting bench. Render strictly in crisp, uniform-weight solid black ink outlines (#000000) on a pure flat white background (#FFFFFF) with completely closed enclosed regions ready for markers or colored pencils. Strictly NO grayscale shading, NO gradients, NO crosshatching, NO filled black shadows, NO stippling, and NO borders.",
-      "preview_asset": "assets/renders/nb3-kdp-coloring-3x4.webp"
+      "preview_asset": "assets/renders/nb3-kdp-coloring-3x4.webp",
+      "tags_l3": [
+        "ecommerce-kdp",
+        "plykit-blueprint",
+        "amazon-kdp",
+        "coloring-book",
+        "line-art"
+      ],
+      "visual_evidence": "existing_lab_render",
+      "roles": [
+        "ecommerce_brand",
+        "marketers_growth"
+      ],
+      "tasks": [
+        "product_food_commercial"
+      ],
+      "output_type": "single_image",
+      "visual_ready": true,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": true,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "original",
+        "creator_handle": "@plykitai",
+        "source_url": "https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-kdp-coloring-300dpi",
+        "via_collection": null,
+        "license_spdx": "MIT",
+        "sample_origin": "lab_render",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "plykit-nb3-kdp-wrap-cover-svg",
@@ -693,9 +1469,7 @@
       "verification_status": "authored_blueprint_pending_render",
       "title_en": "Amazon KDP Full-Wrap Cover (Front + Spine + Back Barcode Box) Layered SVG",
       "title_zh": "Amazon KDP 全包裹封面分层 SVG（含正面主标题、书脊字与背面白底条码框）",
-      "category": "ecommerce-kdp",
       "mode": "svg-layering",
-      "endpoint_id": "google/nano-banana-3/svg-layering",
       "author": "@plykitai",
       "source_url": "https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-kdp-wrap-cover-svg",
       "published_at": "2026-12-09",
@@ -712,7 +1486,41 @@
       ],
       "notes_en": "Plykit-authored blueprint (pending live NB3 render verification). Uses svg-layering so publishers can adjust spine width or ISBN box position cleanly in Figma/Illustrator before KDP PDF export.",
       "notes_zh": "Plykit 原创商用蓝图（待实测）。输出可编辑分层 SVG，方便出版者在导入 KDP 打印 PDF 前微调书脊宽度、副标题与右下角 ISBN 条码区。",
-      "prompt": "Create a full-wrap paperback book cover layout as a layered SVG with live editable text layers divided into Back Cover (left), narrow Spine (center), and Front Cover (right) over a cohesive deep forest-green (#132A1E) botanical gold-foil illustration background. On the Front Cover right half, set bold serif title in warm gold (#EAB308): \"BOTANICAL COLORING STUDIO\" and clean sans-serif subtitle in cream (#FAF5EE): \"40 Mindful Greenhouse & Herb Illustrations\". On the center vertical Spine, set rotated gold text: \"BOTANICAL COLORING STUDIO\". On the Back Cover bottom-right corner, reserve a clean empty solid white (#FFFFFF) rectangular barcode safe box. No gibberish body text."
+      "prompt": "Create a full-wrap paperback book cover layout as a layered SVG with live editable text layers divided into Back Cover (left), narrow Spine (center), and Front Cover (right) over a cohesive deep forest-green (#132A1E) botanical gold-foil illustration background. On the Front Cover right half, set bold serif title in warm gold (#EAB308): \"BOTANICAL COLORING STUDIO\" and clean sans-serif subtitle in cream (#FAF5EE): \"40 Mindful Greenhouse & Herb Illustrations\". On the center vertical Spine, set rotated gold text: \"BOTANICAL COLORING STUDIO\". On the Back Cover bottom-right corner, reserve a clean empty solid white (#FFFFFF) rectangular barcode safe box. No gibberish body text.",
+      "tags_l3": [
+        "ecommerce-kdp",
+        "plykit-blueprint",
+        "amazon-kdp",
+        "svg-layering",
+        "book-cover"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "ecommerce_brand",
+        "marketers_growth"
+      ],
+      "tasks": [
+        "product_food_commercial"
+      ],
+      "output_type": "transparent_layered_svg_perception",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "original",
+        "creator_handle": "@plykitai",
+        "source_url": "https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-kdp-wrap-cover-svg",
+        "via_collection": null,
+        "license_spdx": "MIT",
+        "sample_origin": "authored_blueprint",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "plykit-nb3-upsample-2k-to-8k-print",
@@ -720,9 +1528,7 @@
       "verification_status": "plykit_live_rendered",
       "title_en": "Two-Stage 2K Master -> 8K Large-Format Merch & Billboard Upsample",
       "title_zh": "二段式 2K 定稿升 8K 大幅面印刷级高清放大（10880×6120）",
-      "category": "upsample-perception",
       "mode": "upsample",
-      "endpoint_id": "google/nano-banana-3/upsample",
       "author": "@plykitai",
       "source_url": "https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-upsample-2k-to-8k-print",
       "published_at": "2026-12-09",
@@ -740,7 +1546,40 @@
       "notes_en": "Plykit-authored blueprint (pending live NB3 render verification). Hard fal/Google constraint: 8K upsample REQUIRES >= 2K input and rejects prompt/aspect overrides; PNG at 8K reaches ~100MB (use output_format='webp'/'jpeg' if smaller archive needed).",
       "notes_zh": "Plykit 原创商用蓝图（待实测）。严格遵守上游限制：8K 放大要求输入图至少为 2K 且不传文本 prompt 与比例覆盖；8K PNG 体积约 100MB，Web 场景可改用 webp/jpeg。",
       "prompt": "[Two-Stage Upsample Payload Spec] Prerequisite: verify approved input master in image_urls[0] is >= 2K tier (if 1K, first run upsample at resolution='2K'). Then submit POST to google/nano-banana-3/upsample with image_urls=[approved_2k_master_url], resolution='8K', output_format='png'. Do NOT pass prompt or aspect_ratio parameters.",
-      "preview_asset": "assets/renders/nb3-upsample-4k-1x1.webp"
+      "preview_asset": "assets/renders/nb3-upsample-4k-1x1.webp",
+      "tags_l3": [
+        "upsample-perception",
+        "plykit-blueprint",
+        "8k-upsample",
+        "print-ready",
+        "cost-control"
+      ],
+      "visual_evidence": "existing_lab_render",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "image_editing_restoration_localization"
+      ],
+      "output_type": "single_image",
+      "visual_ready": true,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": true,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "original",
+        "creator_handle": "@plykitai",
+        "source_url": "https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-upsample-2k-to-8k-print",
+        "via_collection": null,
+        "license_spdx": "MIT",
+        "sample_origin": "lab_render",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "plykit-nb3-dense-perception-mask",
@@ -748,9 +1587,7 @@
       "verification_status": "authored_blueprint_pending_render",
       "title_en": "Dense Perception Instance Segmentation -> Zero-Paint Binary Edit Mask",
       "title_zh": "密集视觉感知自动实例分割 → 零手绘直出二值编辑遮罩闭环",
-      "category": "upsample-perception",
       "mode": "dense-perception",
-      "endpoint_id": "google/nano-banana-3/dense-perception",
       "author": "@plykitai",
       "source_url": "https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-dense-perception-mask",
       "published_at": "2026-12-09",
@@ -767,7 +1604,40 @@
       ],
       "notes_en": "Plykit-authored blueprint (pending live NB3 render verification). Automates mask creation by requesting flat-color instance segmentation for a named target + shadow, ready to threshold into mask_url.",
       "notes_zh": "Plykit 原创商用蓝图（待实测）。调用 dense-perception（instance_segmentation）精准标出目标家具及投影边界，经二值化即可直接喂给 edit 端点的 mask_url。",
-      "prompt": "[task='instance_segmentation', target='accent armchair'] Segment the primary upholstered accent armchair in the foreground along with its direct floor contact shadow into a clean flat-color pixel-aligned instance mask so it can be thresholded into a lossless binary PNG edit mask. Ignore wall artwork and potted plants."
+      "prompt": "[task='instance_segmentation', target='accent armchair'] Segment the primary upholstered accent armchair in the foreground along with its direct floor contact shadow into a clean flat-color pixel-aligned instance mask so it can be thresholded into a lossless binary PNG edit mask. Ignore wall artwork and potted plants.",
+      "tags_l3": [
+        "upsample-perception",
+        "plykit-blueprint",
+        "dense-perception",
+        "instance-segmentation",
+        "auto-mask"
+      ],
+      "visual_evidence": "text_only",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "image_editing_restoration_localization"
+      ],
+      "output_type": "transparent_layered_svg_perception",
+      "visual_ready": false,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": false,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "original",
+        "creator_handle": "@plykitai",
+        "source_url": "https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-dense-perception-mask",
+        "via_collection": null,
+        "license_spdx": "MIT",
+        "sample_origin": "authored_blueprint",
+        "takedown_contact": "support@plykit.ai"
+      }
     },
     {
       "id": "plykit-nb3-dense-perception-depth-relight",
@@ -775,9 +1645,7 @@
       "verification_status": "plykit_live_rendered",
       "title_en": "Monocular Metric Depth & Camera-Space Normals for Glass/Liquid Staging",
       "title_zh": "单目公制深度与相机空间表面法线提取（用于透明玻璃与液体打光参考）",
-      "category": "upsample-perception",
       "mode": "dense-perception",
-      "endpoint_id": "google/nano-banana-3/dense-perception",
       "author": "@plykitai",
       "source_url": "https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-dense-perception-depth-relight",
       "published_at": "2026-12-09",
@@ -795,7 +1663,47 @@
       "notes_en": "Plykit-authored blueprint (pending live NB3 render verification). Uses NB3's prompt steering on dense-perception to treat transparent perfume glass as solid outer geometry for clean 3D depth/normal passes.",
       "notes_zh": "Plykit 原创商用蓝图（待实测）。利用 dense-perception 的自然语言引导能力，强制把透明香水瓶玻璃表面按不透明几何体计算深度与法线，用于后续打光或 2.5D 合成。",
       "prompt": "[task='metric_depth' or 'surface_normals'] Treat the transparent crystal perfume bottle and glass cap as solid opaque outer surfaces rather than seeing through to the background stone wall behind them. Preserve crisp geometric silhouette edges along the beveled bottle shoulders and atomizer neck.",
-      "preview_asset": "assets/renders/nb3-dense-depth-1x1.webp"
+      "preview_asset": "assets/renders/nb3-dense-depth-1x1.webp",
+      "tags_l3": [
+        "upsample-perception",
+        "plykit-blueprint",
+        "dense-perception",
+        "metric-depth",
+        "surface-normals"
+      ],
+      "visual_evidence": "existing_lab_render",
+      "roles": [
+        "designers_product_teams"
+      ],
+      "tasks": [
+        "image_editing_restoration_localization"
+      ],
+      "output_type": "transparent_layered_svg_perception",
+      "visual_ready": true,
+      "runnable": false,
+      "shelf_status": {
+        "visual_ready": true,
+        "runnable": false,
+        "index_eligible": false,
+        "public_visible": true
+      },
+      "cta_mode": "blueprint_only",
+      "attribution": {
+        "source_type": "original",
+        "creator_handle": "@plykitai",
+        "source_url": "https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-nano-banana-3-prompts#plykit-nb3-dense-perception-depth-relight",
+        "via_collection": null,
+        "license_spdx": "MIT",
+        "sample_origin": "lab_render",
+        "takedown_contact": "support@plykit.ai"
+      }
     }
-  ]
+  ],
+  "projection_source": "Existing repository catalog; local Day 1 migration, not full RecipeSpec execution records",
+  "shelf_counts": {
+    "visual_ready": 6,
+    "runnable": 0,
+    "index_eligible": 0,
+    "public_visible": 29
+  }
 }

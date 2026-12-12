@@ -1,6 +1,7 @@
+> Maintained 2026-12-12. [Google Gemini image documentation](https://ai.google.dev/gemini-api/docs/image-generation) · [Google pricing](https://ai.google.dev/gemini-api/docs/pricing) · [Plykit current quote](https://plykit.ai/nano-banana-3). Mode labels and parameter tables below describe the maintained Plykit workflow; they are not a direct Google API specification. Historic examples are not a fresh runtime verification.
+
 # 04 · E-Commerce HEX Color Lock, Amazon KDP Workflows & 4K/8K Upsampling
 
-> **Verified:** `2026-12-09` from Google Cloud / DeepMind specifications, `fal.ai` OpenAPI schemas (`upsample` & `edit`), and Plykit commercial workflow standards.  
 > **Plykit Hub:** [Explore Nano Banana 3 on Plykit](https://plykit.ai/nano-banana-3?utm_source=github&utm_medium=guide&utm_campaign=awesome-nano-banana-3-prompts)
 
 ---
@@ -38,5 +39,5 @@ Nano Banana 3 introduces major upgrades for Amazon KDP publishers:
 `8K` costs **~10x more** than `1K` (`11,340` vs `1,120` image output tokens: `$0.3402` vs `$0.0336` Google Standard; `$0.4002` vs `$0.0395` fal base). Never burn `8K` on exploratory drafts:
 
 1. **Draft at `1K`** (`minimal` or `medium` thinking) to verify layout, HEX color harmony, and text placement.
-2. **Refine / Mask-Edit at `2K`**: `2K` is Google's recommended floor for legible fine typography and is the **mandatory prerequisite resolution for `8K` upsampling** (`google/nano-banana-3/upsample` rejects `< 2K` sources for `8K`).
-3. **Upsample Approved Masters Last**: Call `google/nano-banana-3/upsample` (`resolution="4K"` for A4/KDP print, or `"8K"` for large-format posters/billboards/heavy crops). Remember `upsample` takes `image_urls` ONLY (`1–14` images) and ignores text prompts or aspect ratio changes.
+2. **Refine / Mask-Edit at `2K`**: `2K` is Google's recommended floor for legible fine typography and is the **mandatory prerequisite resolution for `8K` upsampling** (`upsample` rejects `< 2K` sources for `8K`).
+3. **Upsample Approved Masters Last**: Call `upsample` (`resolution="4K"` for A4/KDP print, or `"8K"` for large-format posters/billboards/heavy crops). Remember `upsample` takes `image_urls` ONLY (`1–14` images) and ignores text prompts or aspect ratio changes.

@@ -1,0 +1,15 @@
+{
+  "files": {
+    "scripts/build_readme.py": "69d62069362a7404bdae6ffe4ce3330ee1bd78e39207e2bd6c5067152bc077c8",
+    "scripts/repository_checks.py": "0e5ea5bc43a9a739685b1be2ba0950032db61ce6a74b4f3bb12dcadc91cc25a4",
+    "skills/nano-banana-3-prompts/SKILL.md": "dafdd31b20c14db7344560632756b432f6bd7db7edc698720cc1dc4ef0e9ce01",
+    "skills/nano-banana-3-prompts/references/01-seven-endpoints-and-specs.md": "d2935a419a849d5dc1fc29dddd260eb37ca41cfe97260c4a59c15d772697b33a",
+    "skills/nano-banana-3-prompts/references/02-editability-keep-clauses-and-masks.md": "de5d01f4373a24a8b5b240f6945d446f9ebd8c2498691b4079cc4994e1b5fa4b",
+    "skills/nano-banana-3-prompts/references/03-layers-rgba-and-editable-svg.md": "0b4bb785b700cb4016fb62ed46d137663fe5c190e659be9bdd664627208781db",
+    "skills/nano-banana-3-prompts/references/04-ecommerce-hex-kdp-and-8k-upsample.md": "9f918f1c12af21abd997080da06803379feadae5b578117f9b0be10711155e4e",
+    "skills/nano-banana-3-prompts/references/endpoints-and-pricing.md": "bed3966262ddbbb89549d9943ccc3df243e2164d55af832bffefafb5fc037f61",
+    "skills/nano-banana-3-prompts/references/pitfalls-and-routing.md": "a8ec926eb7cee2a341c6f7855596aa7410ead5e8ebdde0ab5c0c31cc8438a962",
+    "skills/nano-banana-3-prompts/references/prompt-templates.md": "82ff7ef1c485b81683659668a06ec43ad26c95e0637d271f284ae2189b3a73ab"
+  },
+  "source_repository": "plykitai/plykit-skills"
+}

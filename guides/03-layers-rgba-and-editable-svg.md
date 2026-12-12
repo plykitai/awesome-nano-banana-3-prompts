@@ -1,13 +1,15 @@
+> Maintained 2026-12-12. [Google Gemini image documentation](https://ai.google.dev/gemini-api/docs/image-generation) · [Google pricing](https://ai.google.dev/gemini-api/docs/pricing) · [Plykit current quote](https://plykit.ai/nano-banana-3). Mode labels and parameter tables below describe the maintained Plykit workflow; they are not a direct Google API specification. Historic examples are not a fresh runtime verification.
+
 # 03 · Auto Layer Decomposition, Native RGBA Cutouts & Hybrid Layered SVG
 
-> **Verified:** `2026-12-09` from `google/nano-banana-3/{layer-decomposition,segment,svg-layering}` OpenAPI schemas and live API benchmarks (`flaviocopes.com`, Google Cloud Dev Guide).  
+> **Verified:** `2026-12-09` from `{layer-decomposition,segment,svg-layering}` OpenAPI schemas and live API benchmarks (`flaviocopes.com`, Google Cloud Dev Guide).
 > **Plykit Hub:** [Explore NB3 Prompt Recipes on Plykit](https://plykit.ai/nano-banana-3/prompts?utm_source=github&utm_medium=guide&utm_campaign=awesome-nano-banana-3-prompts)
 
 ---
 
 ## 1. Auto Layer Decomposition (`layer-decomposition`)
 
-Instead of flattening foreground text, products, and scenery into one grid, `google/nano-banana-3/layer-decomposition` separates an input image into **`3` to `6` full-canvas PNG layers** in z-order:
+Instead of flattening foreground text, products, and scenery into one grid, `layer-decomposition` separates an input image into **`3` to `6` full-canvas PNG layers** in z-order:
 - **`layers[0]`**: Cleanly **inpainted opaque background** (foreground items removed and hidden wall/sky reconstructed).
 - **`layers[1..N]`**: **Transparent RGBA foreground plates** aligned to the exact original canvas coordinates.
 
@@ -22,7 +24,7 @@ Instead of flattening foreground text, products, and scenery into one grid, `goo
 
 ## 2. Native RGBA Cutouts & Object Segmentation (`segment`)
 
-Use `google/nano-banana-3/segment` (or `background="transparent"` + `output_format="png"` on base generation) when you want true 4-channel RGBA PNGs without a separate background-removal API:
+Use `segment` (or `background="transparent"` + `output_format="png"` on base generation) when you want true 4-channel RGBA PNGs without a separate background-removal API:
 - **`placement="original"`** (default): Preserves exact canvas position so you can drop the cutout back into a multi-layer layout.
 - **`placement="centered"`**: Centers each extracted item with even transparent margins for product catalogs or sticker sheets.
 - **Crowded scenes**: Supply `marked_image_url` (a copy of `image_url` with a bold red circle/box/arrow) alongside the clean `image_url` so NB3 isolates the exact target without transferring the red mark onto the cutout.
@@ -32,7 +34,7 @@ Use `google/nano-banana-3/segment` (or `background="transparent"` + `output_form
 
 ## 3. Hybrid Layered SVG (`svg-layering`) — Marketing Claim vs. Code Reality
 
-Both Google's blog and real developer testing confirm critical engineering nuances for `google/nano-banana-3/svg-layering`:
+Both Google's blog and real developer testing confirm critical engineering nuances for `svg-layering`:
 - **What it actually outputs**: A self-contained `image/svg+xml` file containing **live editable `<text>` elements**, named `<g>` layer groups, exact HEX vector shapes (`<rect fill="#14213D">`), AND **embedded base64 raster PNG layers** alongside a flattened `preview_image` PNG.
 - **Why that matters**:
   1. You **CAN** open the `.svg` in Figma/Illustrator or edit `<text>` copy, HEX fills, and translations directly in XML/DOM with zero extra model calls.

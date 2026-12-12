@@ -1,0 +1,12 @@
+{
+  "repo": "awesome-nano-banana-3-prompts",
+  "title": "Awesome Nano Banana 3 Prompts",
+  "skills": [
+    "nano-banana-3-prompts"
+  ],
+  "model_path": "nano-banana-3",
+  "guide_slug": "nano-banana-3-prompt-guide-2026",
+  "entries": true,
+  "summary_en": "Creator-credited image prompts, local previews and portable Agent instructions. Full prompts work offline.",
+  "summary_zh": "带原作者署名的图片提示词、本地预览与可安装 Agent 技能，完整提示词可离线使用。"
+}

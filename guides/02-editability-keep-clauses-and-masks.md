@@ -1,6 +1,8 @@
+> Maintained 2026-12-12. [Google Gemini image documentation](https://ai.google.dev/gemini-api/docs/image-generation) · [Google pricing](https://ai.google.dev/gemini-api/docs/pricing) · [Plykit current quote](https://plykit.ai/nano-banana-3). Mode labels and parameter tables below describe the maintained Plykit workflow; they are not a direct Google API specification. Historic examples are not a fresh runtime verification.
+
 # 02 · Editability First: Keep Clauses, Hard Masks, Soft Annotations & Auto-Masking
 
-> **Verified:** `2026-12-09` from Google Cloud's official prompting & developer guides plus early creator field tests.  
+> **Verified:** `2026-12-09` from Google Cloud's official prompting & developer guides plus early creator field tests.
 > **Related Hub:** [Read the Complete 2026 NB3 Guide on Plykit](https://plykit.ai/posts/nano-banana-3-prompt-guide-2026?utm_source=github&utm_medium=guide&utm_campaign=awesome-nano-banana-3-prompts)
 
 ---
@@ -22,7 +24,7 @@ Earlier image generators behaved like slot machines: changing a sofa's fabric or
 
 ## 2. Hard Binary Masks (`mask_url`) vs. Soft Annotations
 
-### Hard Binary Mask Rules (`google/nano-banana-3/edit`)
+### Hard Binary Mask Rules (`edit`)
 - `image_urls[0]` MUST be an **opaque** base image (`<= 2K` recommended before upsampling).
 - `mask_url` MUST be a **lossless PNG** matching the EXIF-oriented pixel dimensions of `image_urls[0]`:
   - **White pixels (`> 127`)**: Editable region.
@@ -31,9 +33,9 @@ Earlier image generators behaved like slot machines: changing a sofa's fabric or
 
 ### Automated Zero-Paint Masking via `dense-perception`
 You no longer need to paint masks manually in Photoshop:
-1. Call `google/nano-banana-3/dense-perception` with `task="instance_segmentation"` and `target="sofa"` (or `task="metric_depth"`).
+1. Call `dense-perception` with `task="instance_segmentation"` and `target="sofa"` (or `task="metric_depth"`).
 2. Threshold the target object's flat-color mask (dilating slightly for shadow margin) into a lossless binary PNG.
-3. Pass that binary PNG directly as `mask_url` to `google/nano-banana-3/edit`.
+3. Pass that binary PNG directly as `mask_url` to `edit`.
 
 ---
 

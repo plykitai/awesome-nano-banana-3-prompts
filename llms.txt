@@ -1,0 +1,51 @@
+Awesome Nano Banana 3 Prompts
+Creator-credited image prompts, local previews and portable Agent instructions. Full prompts work offline.
+
+README.md - English overview
+README.zh-CN.md - Chinese overview
+LICENSE - MIT code/originals
+ATTRIBUTION.md - source rights and creator ledger
+TAKEDOWN.md - 24h removal channel
+CONTRIBUTING.md - submission and verification
+scripts/build_readme.py --check - deterministic verification
+skills/nano-banana-3-prompts/SKILL.md - bilingual triggers and core instructions
+skills/nano-banana-3-prompts/references/01-seven-endpoints-and-specs.md - detailed reference
+skills/nano-banana-3-prompts/references/02-editability-keep-clauses-and-masks.md - detailed reference
+skills/nano-banana-3-prompts/references/03-layers-rgba-and-editable-svg.md - detailed reference
+skills/nano-banana-3-prompts/references/04-ecommerce-hex-kdp-and-8k-upsample.md - detailed reference
+skills/nano-banana-3-prompts/references/endpoints-and-pricing.md - detailed reference
+skills/nano-banana-3-prompts/references/pitfalls-and-routing.md - detailed reference
+skills/nano-banana-3-prompts/references/prompt-templates.md - detailed reference
+data/prompts.json - full distribution projection
+data/prompts.jsonl - one record per line
+data/prompts.schema.json - JSON Schema contract
+data/projection-notes.md - migration evidence boundaries
+prompts/google-cloud-sofa-hex-recolor.md - Milanese Gallery Sofa HEX Recolor (#C86D49) & Marble Swap
+prompts/google-cloud-sketch-annotation-move.md - Visual Sketch Annotation: Move Chair & Replace Cube with Lamp
+prompts/google-cloud-binary-mask-apparel.md - Hard Binary Mask Apparel Swap (Keep Trench Coat & Pose)
+prompts/google-cloud-ghost-mannequin-cutout.md - Ghost-Mannequin Apparel Extraction onto True RGBA Transparency
+prompts/google-cloud-die-cut-vinyl-sticker.md - Die-Cut Matte Vinyl Cloud Sticker (#1626C7 / #FF4D00 · RGBA)
+prompts/google-cloud-4layer-shoe-ad.md - 4-Layer Poster Decomposition with Restored Occluded Headline
+prompts/google-cloud-4layer-parallax-game.md - 2.5D Game Key-Art Depth Decomposition (4 Parallax Plates)
+prompts/google-cloud-svg-headphones-ad.md - Editorial Headphones Campaign as Layered Editable SVG
+prompts/google-cloud-curved-can-label-wrap.md - Curved Aluminum Can Label Wrap + Water Droplets (#E2F13B)
+prompts/google-cloud-spanish-slide-localize.md - In-Image Cloud UI Localization (English to Spanish Grid Slide)
+prompts/google-cloud-search-bean-to-bar.md - Search-Grounded 5-Stage Chocolate Process Slide (Web Search On)
+prompts/google-devguide-bubble-style-streetwear.md - 35mm Streetwear Photography with Silhouette Bubble Typography
+prompts/google-devguide-vibe-magazine-svg.md - VIBE Magazine Cover as Layered SVG with Two Locked Subtitles
+prompts/deepmind-snells-law-caustic-optics.md - Snell's Law Glass Refraction & Spectral Caustics (Coordinate-Locked)
+prompts/deepmind-pamukkale-cut-paper-relief.md - Pamukkale 3D Layered Cut-Paper Topographic Macro Relief
+prompts/flaviocopes-moka-pot-hex-recolor.md - Multi-Turn Cobalt HEX (#0000EE) Moka Pot Repaint on Preserved RGBA
+prompts/flaviocopes-cinque-terre-4layers.md - Cinque Terre Poster 4-Layer Registered PNG Decomposition
+prompts/roos-4turn-room-to-4k-upscale.md - 3-Turn Interior Staging Sequence + Final 4K Upscale Discipline
+prompts/sloosh-candid-phone-kitchen-portrait.md - Anti-Plastic Candid Phone Snapshot (Structured Field Labels)
+prompts/plykit-nb3-ecom-rgba-product-cutout.md - Product Studio Native RGBA Cutout (Interior Handle Alpha & Contact Shadow)
+prompts/plykit-nb3-ecom-hex-sku-variants.md - E-Commerce SKU HEX Colorway Lock (#1E3A8A -> #0F766E) with Label Lock
+prompts/plykit-nb3-marketing-svg-ad-pack.md - Marketing Studio 4:5 Hybrid Layered SVG Ad (Live Headline, Price & CTA)
+prompts/plykit-nb3-ad-4layer-decompose.md - Finished Ad 4-Layer Decomposition for Safe-Zone Reframing (4:5 -> 9:16)
+prompts/plykit-nb3-mask-packaging-proof.md - Hard-Mask Background Restage (100% Pixel-Locked Product Label)
+prompts/plykit-nb3-kdp-coloring-300dpi.md - Amazon KDP Clean Black-Ink Coloring Interior (Zero Grayscale Shading)
+prompts/plykit-nb3-kdp-wrap-cover-svg.md - Amazon KDP Full-Wrap Cover (Front + Spine + Back Barcode Box) Layered SVG
+prompts/plykit-nb3-upsample-2k-to-8k-print.md - Two-Stage 2K Master -> 8K Large-Format Merch & Billboard Upsample
+prompts/plykit-nb3-dense-perception-mask.md - Dense Perception Instance Segmentation -> Zero-Paint Binary Edit Mask
+prompts/plykit-nb3-dense-perception-depth-relight.md - Monocular Metric Depth & Camera-Space Normals for Glass/Liquid Staging
