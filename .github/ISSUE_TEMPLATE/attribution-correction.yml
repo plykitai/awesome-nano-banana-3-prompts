@@ -1,5 +1,5 @@
 name: 'Correct attribution / 修正署名'
-description: 'Provide source and requested action; private evidence goes to support@plykit.ai.'
+description: 'Provide source and requested action; private evidence goes to hello@plykit.ai.'
 title: '[attribution-correction] '
 body:
   - type: input

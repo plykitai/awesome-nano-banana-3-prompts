@@ -1,6 +1,6 @@
 # 24h removal and attribution correction / 24h 下架与署名修正
 
-Email support@plykit.ai with the entry ID or file path, source URL, your relationship to the work and the requested correction or removal. Use the removal or attribution issue form for non-private details. Do not publish identity documents in a public issue.
+Email hello@plykit.ai with the entry ID or file path, source URL, your relationship to the work and the requested correction or removal. Use the removal or attribution issue form for non-private details. Do not publish identity documents in a public issue.
 
 Within 24h after receipt, we will remove the disputed entry/media while reviewing it or apply the requested attribution correction. If rights remain unclear, keep the material withdrawn until resolved. Contact the same address if further copies in this repository need removal.
 

@@ -1,5 +1,5 @@
 name: 'Submit a prompt / 投稿'
-description: 'Provide source and requested action; private evidence goes to support@plykit.ai.'
+description: 'Provide source and requested action; private evidence goes to hello@plykit.ai.'
 title: '[submit-prompt] '
 body:
   - type: input

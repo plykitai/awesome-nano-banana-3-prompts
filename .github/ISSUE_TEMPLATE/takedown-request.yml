@@ -1,5 +1,5 @@
 name: 'Remove content / 下架'
-description: 'Provide source and requested action; private evidence goes to support@plykit.ai.'
+description: 'Provide source and requested action; private evidence goes to hello@plykit.ai.'
 title: '[takedown-request] '
 body:
   - type: input

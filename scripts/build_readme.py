@@ -143,7 +143,7 @@ def outputs(config):
         for entry in entries:
             attrs += ['| ' + cell(entry['id']) + ' | ' + ' | '.join(cell(entry['attribution'][k]) for k in ATTRIBUTION_FIELDS) + ' |']
     else:
-        attrs += ['| creative-pack | original | @plykitai | https://github.com/plykitai/plykit-skills | none | MIT | authored instructions | support@plykit.ai |', '',
+        attrs += ['| creative-pack | original | @plykitai | https://github.com/plykitai/plykit-skills | none | MIT | authored instructions | hello@plykit.ai |', '',
                   'Model skills are byte-synchronized from this pack into their model repositories. No creator media is bundled in this pack. Model-repository creator ledgers remain authoritative for their sample catalogs.']
     result['ATTRIBUTION.md'] = '\n'.join(attrs) + '\n'
     index = [config['title'], config['summary_en'], '', 'README.md - English overview',
